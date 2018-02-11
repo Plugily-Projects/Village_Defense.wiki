@@ -1,5 +1,5 @@
 * [Home](https://github.com/Plajer/Village_Defense/wiki)
 * [Setup](https://github.com/Plajer/Village_Defense/wiki/setup)
-* [Maps](https://github.com/Plajer/Village_Defense/wiki/village_defense_maps)
+* [Maps](https://github.com/Plajer/Village_Defense/wiki/Village-Defense-maps)
 * [Typical problems](https://github.com/Plajer/Village_Defense/wiki)
 * [FAQ](https://github.com/Plajer/Village_Defense/wiki)
