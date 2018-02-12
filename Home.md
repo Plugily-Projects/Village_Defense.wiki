@@ -1,1 +1,7 @@
-Welcome to the Village_Defense wiki!
+![](https://proxy.spigotmc.org/55a34328c618b765d62baaf56b4d9e80b0eb37bc?url=http%3A%2F%2Fi60.tinypic.com%2F28i8cw6.png)
+## Village Defense 3 official wiki!
+
+#### Main content
+* [FAQ](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions "Frequently Asked Questions")
+* [Typical problems](https://github.com/Plajer/Village_Defense/wiki/Typical-problems "Typical problems with Village Defense 3")
+* [Simple arena setup](https://github.com/Plajer/Village_Defense/wiki/setup "How to setup arena for Village Defense 3")
