@@ -2,8 +2,8 @@
 #### Full java documentation: [LINKHERE!!!]
 
 ## Table of contents
-* [API Events](https://github.com/Plajer/Village_Defense/wiki/API#Events)
-* [Stats storage](https://github.com/Plajer/Village_Defense/wiki/API#Stats-storage)
+* [API Events](https://github.com/Plajer/Village_Defense/wiki/API#events)
+* [Stats storage](https://github.com/Plajer/Village_Defense/wiki/API#stats-storage)
 
 **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
