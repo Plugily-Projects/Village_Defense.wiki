@@ -5,8 +5,52 @@
 * [API Events](https://github.com/Plajer/Village_Defense/wiki/API#Events)
 * [Stats storage](https://github.com/Plajer/Village_Defense/wiki/API#Stats-storage)
 
+**Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
+
 # Events
-to finish
+* [VillageGameJoinAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#VillageGameJoinAttemptEvent)
+* [VillageGameLeaveAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#VillageGameLeaveAttemptEvent)
+
+
+***
+
+### **VillageGameJoinAttemptEvent** (**Cancellable**)
+
+Event is called when player is trying to join a game instance.
+
+**Example:**
+```
+    @EventHandler
+    public void onGameJoin(VillageGameJoinAttemptEvent e){
+        e.getPlayer().sendMessage("You have joined " + e.getTargetGameInstance().getID());
+        e.setCancelled(true);
+        e.getPlayer().sendMessage("Or maybe not? :D");
+    }
+```
+
+> **event#getPlayer()** - returns player involved in this event
+
+> **event#getTargetGameInstance()** - returns existing game instance where player is attempting to join
+
+
+***
+
+
+### **VillageGameLeaveAttemptEvent**
+
+Event is called when player is trying to leave a game instance.
+
+**Example:**
+```
+    @EventHandler
+    public void onGameQuit(VillageGameLeaveAttemptEvent e){
+        e.getPlayer().sendMessage("You have quitted" + e.getGameInstance().getID());
+    }
+```
+
+> **event#getPlayer()** - returns player involved in this event
+
+> **event#getGameInstance()** - returns existing game instance what player is attempting to leave
 
 # Stats storage
 to finish
