@@ -3,4 +3,5 @@
 * [Maps](https://github.com/Plajer/Village_Defense/wiki/Village-Defense-maps)
 * [Typical problems](https://github.com/Plajer/Village_Defense/wiki/Typical-problems)
 * [FAQ](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions)
+* Addons (soon)
 * [Developer API](https://github.com/Plajer/Village_Defense/wiki/API)
