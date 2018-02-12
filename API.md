@@ -8,8 +8,8 @@
 **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
 # Events
-* [VillageGameJoinAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#VillageGameJoinAttemptEvent)
-* [VillageGameLeaveAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#VillageGameLeaveAttemptEvent)
+* [VillageGameJoinAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable)
+* [VillageGameLeaveAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegameleaveattemptevent)
 
 
 ***
@@ -53,4 +53,4 @@ Event is called when player is trying to leave a game instance.
 > **event#getGameInstance()** - returns existing game instance what player is attempting to leave
 
 # Stats storage
-to finish
+This part of wiki will be finished later!
