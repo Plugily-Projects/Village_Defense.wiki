@@ -1,13 +1,13 @@
-**General**
-* [Home](https://github.com/Plajer/Village_Defense/wiki)
+## [Home](https://github.com/Plajer/Village_Defense/wiki)
+### **General**
 * [Maps](https://github.com/Plajer/Village_Defense/wiki/Village-Defense-maps)
 * Addons (soon)
 
-**Support**
+### **Support**
 * [Setup](https://github.com/Plajer/Village_Defense/wiki/setup)
 * [Typical problems](https://github.com/Plajer/Village_Defense/wiki/Typical-problems)
 * [FAQ](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions)
 
-**Developement space**
+### **Developement space**
 * [Developer API](https://github.com/Plajer/Village_Defense/wiki/API)
 * Java Docs (soon)
