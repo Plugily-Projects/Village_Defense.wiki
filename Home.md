@@ -5,3 +5,4 @@
 * [FAQ](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions "Frequently Asked Questions")
 * [Typical problems](https://github.com/Plajer/Village_Defense/wiki/Typical-problems "Typical problems with Village Defense 3")
 * [Simple arena setup](https://github.com/Plajer/Village_Defense/wiki/setup "How to setup arena for Village Defense 3")
+* [Developers API](https://github.com/Plajer/Village_Defense/wiki/API "Official developer API for Village Defense 3")
