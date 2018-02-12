@@ -10,6 +10,10 @@
 # Events
 * [VillageGameJoinAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable)
 * [VillageGameLeaveAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegameleaveattemptevent)
+* VillageGameStopEvent
+* VillagePlayerChooseKitEvent
+* VillageWaveEndEvent
+* VillageWaveStartEvent
 
 
 ***
