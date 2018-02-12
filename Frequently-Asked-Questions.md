@@ -1,1 +1,21 @@
-todo
+# Frequently Asked Questions
+
+## Table of contents
+* How to setup the shop?
+* [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
+
+***
+
+### Supported versions of Village Defense 3
+Supported versions are currently 1.8.x, 1.9.2, 1.11.x, 1.12 - 1.12.2.
+If your plugin doesn't startup and you don't have this version you're receiving this message:
+```
+  _   _           _                                                    _                _ 
+ | \ | |   ___   | |_     ___   _   _   _ __    _ __     ___    _ __  | |_    ___    __| |
+ |  \| |  / _ \  | __|   / __| | | | | | '_ \  | '_ \   / _ \  | '__| | __|  / _ \  / _` |
+ | |\  | | (_) | | |_    \__ \ | |_| | | |_) | | |_) | | (_) | | |    | |_  |  __/ | (_| |
+ |_| \_|  \___/   \__|   |___/  \__,_| | .__/  | .__/   \___/  |_|     \__|  \___|  \__,_|
+                                       |_|     |_|                                        
+Your server version is not supported by Village Defense!
+Sadly, we must shut off. Maybe you consider changing your server version?
+```
