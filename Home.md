@@ -7,3 +7,6 @@
 * [Simple arena setup](https://github.com/Plajer/Village_Defense/wiki/setup "How to setup arena for Village Defense 3")
 * [Maps](https://github.com/Plajer/Village_Defense/wiki/Village-Defense-maps "Maps for Village Defense 3")
 * [Developers API](https://github.com/Plajer/Village_Defense/wiki/API "Official developer API for Village Defense 3")
+
+### Official test server
+**MCGB.pl** - 1.8-1.12 | Join through _Village_ NPC
