@@ -1,13 +1,13 @@
 # Commands and Permissions
 
 ## Table of contents
-* [Commands & Permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#commands)
+* [Commands & Permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#commands-and-permissions)
 * Basic permissions (via config.yml)
 * Custom permissions
 
 ***
 
-## Commands
+## Commands and permissions
 **<required argument>** **(optional argument)**
 ### Player commands
 | Command          | Permission                                                     | Description                                                 |
