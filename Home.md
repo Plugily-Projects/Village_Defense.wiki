@@ -1,4 +1,4 @@
-![](https://proxy.spigotmc.org/55a34328c618b765d62baaf56b4d9e80b0eb37bc?url=http%3A%2F%2Fi60.tinypic.com%2F28i8cw6.png)
+![](https://cdn.discordapp.com/attachments/212559718118457345/419467273200336896/unknown.png)
 ## Village Defense 3 official wiki!
 
 ### Main content
