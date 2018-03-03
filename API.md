@@ -10,7 +10,7 @@
 # Events
 * [VillageGameJoinAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable)
 * [VillageGameLeaveAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegameleaveattemptevent)
-* VillageGameStartEvent
+* [VillageGameStartEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamestartevent)
 * VillageGameStopEvent
 * VillagePlayerChooseKitEvent
 * VillageWaveEndEvent
@@ -37,6 +37,25 @@ Event is called when player is trying to join a game instance.
 
 > **event#getTargetGameInstance()** - returns existing game instance where player is attempting to join
 
+
+***
+
+
+### **VillageGameStartEvent**
+
+Event is called when game instance starts.
+
+**Example:**
+```
+    @EventHandler
+    public void onGameStart(VillageGameStartEvent e){
+        for(Player p : e.getGameInstance().getPlayers()){
+            p.sendMessage("Game has started!");
+        }
+    }
+```
+
+> **event#getGameInstance()** - returns event game instance
 
 ***
 
