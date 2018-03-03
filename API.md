@@ -1,5 +1,5 @@
 # Developer API
-### Full java documentation: https://plajer.github.io/Village_Defense/
+#### Full java documentation: https://plajer.github.io/Village_Defense/
 
 ## Table of contents
 * [API Events](https://github.com/Plajer/Village_Defense/wiki/API#events)
