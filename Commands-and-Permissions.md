@@ -8,8 +8,8 @@
 
 ***
 
-### Commands
-## Player commands
+## Commands
+### Player commands
 | Command          | Permission                                                     | Description                                                 |
 |------------------|----------------------------------------------------------------|-------------------------------------------------------------|
 | /vd join <arena> | villagedefense.join.<arena> villagedefense.join.* (all arenas) | Joins specified arena                                       |
