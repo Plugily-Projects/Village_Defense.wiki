@@ -8,7 +8,7 @@
 ***
 
 ## Commands and permissions
-**<required argument>** **(optional argument)**
+`<required argument>    (optional argument)`
 ### Player commands
 | Command          | Permission                                                     | Description                                                 |
 |------------------|----------------------------------------------------------------|-------------------------------------------------------------|
