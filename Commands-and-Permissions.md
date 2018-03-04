@@ -8,29 +8,29 @@
 ***
 
 ## Commands and permissions
-`<required argument>    (optional argument)`
+`((required argument))    (optional argument)`
 ### Player commands
 | Command          | Permission                                                     | Description                                                 |
 |------------------|----------------------------------------------------------------|-------------------------------------------------------------|
-| /vd join <arena> | villagedefense.join.<arena> villagedefense.join.* (all arenas) | Joins specified arena                                       |
+| /vd join ((arena)) | villagedefense.join.<arena> villagedefense.join.* (all arenas) | Joins specified arena                                       |
 | /vd stats        | none                                                           | Shows your stats                                            |
 | /vd leave        | none                                                           | Quits current game. You can disable game quit in config.yml |
 
 ### Admin commands
 | Command                            | Permission                                                       | Description                                                              | Vaild executors                                    |
 |------------------------------------|------------------------------------------------------------------|--------------------------------------------------------------------------|----------------------------------------------------|
-| /vd create <arena>                 | villagedefense.admin.create                                      | Creates new arena with specified name                                    | Player                                             |
-| /vd <arena> edit                   | villagedefense.admin.create                                      | Edits existing arena                                                     | Player                                             |
+| /vd create ((arena))                 | villagedefense.admin.create                                      | Creates new arena with specified name                                    | Player                                             |
+| /vd ((arena)) edit                   | villagedefense.admin.create                                      | Edits existing arena                                                     | Player                                             |
 | /vda stop                          | villagedefense.admin.stopgame                                    | Stops game you're playing                                                | Player                                             |
 | /vda forcestart                    | villagedefense.admin.forcestart                                  | Force starts game you're in                                              | Player                                             |
 | /vda respawn (player)              | villagedefense.admin.respawn villagedefense.admin.respawn.others | Respawn you/specified player in your arena                               | Player                                             |
 | /vda spychat                       | villagedefense.admin.spychat                                     | Toggles all arenas chat visibility (multi-arena feature only)            | Player                                             |
 | /vda reload                        | villagedefense.admin.reload                                      | Reloads all game instances **(they are stopped!)**                       | Player / Console                                   |
 | /vda setshopchest                  | villagedefense.admin.setshopchest                                | Sets game chest shop                                                     | Player                                             |
-| /vda addsign <arena>               | villagedefense.admin.addsign                                     | Adds new sign for specified arena                                        | Player                                             |
-| /vda delete <arena>                | villagedefense.admin.delete                                      | Deletes specified arena                                                  | Player                                             |
-| /vda tp <arena> <location type>    | villagedefense.admin.teleport                                    | Teleports to specified arena location **Locations:** START, END, LOBBY   | Player                                             |
-| /vda clear <zombie/villager/golem> | villagedefense.admin.clear                                       | Clears specified mobs in your game                                       | Player                                             |
-| /vda addorbs <amount> (player)     | villagedefense.admin.addorbs villagedefense.admin.addorbs.others | Adds orbs (game currency) to you / specified player                      | Player / Console when player argument is specified |
-| /vda setwave <number>              | villagedefense.admin.setwave                                     | Sets wave of game                                                        | Player                                             |
-| /vda setprice <amount>             | villagedefense.admin.setprice                                    | Sets price of holding item (use this for shop otherwise item won't work) | Player                                             |
+| /vda addsign ((arena))               | villagedefense.admin.addsign                                     | Adds new sign for specified arena                                        | Player                                             |
+| /vda delete ((arena))                | villagedefense.admin.delete                                      | Deletes specified arena                                                  | Player                                             |
+| /vda tp ((arena)) ((location type))    | villagedefense.admin.teleport                                    | Teleports to specified arena location **Locations:** START, END, LOBBY   | Player                                             |
+| /vda clear ((zombie/villager/golem)) | villagedefense.admin.clear                                       | Clears specified mobs in your game                                       | Player                                             |
+| /vda addorbs ((amount)) (player)     | villagedefense.admin.addorbs villagedefense.admin.addorbs.others | Adds orbs (game currency) to you / specified player                      | Player / Console when player argument is specified |
+| /vda setwave ((number))              | villagedefense.admin.setwave                                     | Sets wave of game                                                        | Player                                             |
+| /vda setprice ((amount))             | villagedefense.admin.setprice                                    | Sets price of holding item (use this for shop otherwise item won't work) | Player                                             |
