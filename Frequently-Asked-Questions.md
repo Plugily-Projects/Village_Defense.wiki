@@ -3,7 +3,10 @@
 ## Table of contents
 * How to setup the shop?
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
-
+* language.yml file is empty!
+* Can I set up secret weel?
+* What's new in VD 3?
+* Can I donate you?
 ***
 
 ### Supported versions of Village Defense 3
