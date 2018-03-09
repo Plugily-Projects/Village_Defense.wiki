@@ -13,7 +13,7 @@
 | Command          | Permission                                                     | Description                                                 |
 |------------------|----------------------------------------------------------------|-------------------------------------------------------------|
 | /vd join ((arena)) | villagedefense.join.<arena> villagedefense.join.* (all arenas) | Joins specified arena                                       |
-| /vd stats        | none                                                           | Shows your stats                                            |
+| /vd stats (online player)        | none                                                           | Shows your stats                                            |
 | /vd leave        | none                                                           | Quits current game. You can disable game quit in config.yml |
 
 ### Admin commands
