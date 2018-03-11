@@ -18,6 +18,7 @@
 
 ### Admin commands
 **You can use `villagedefense.admin.*` permission to give all admin commands permission**
+
 | Command                            | Permission                                                       | Description                                                              | Vaild executors                                    |
 |------------------------------------|------------------------------------------------------------------|--------------------------------------------------------------------------|----------------------------------------------------|
 | /vd create [arena]                 | villagedefense.admin.create                                      | Creates new arena with specified name                                    | Player                                             |
