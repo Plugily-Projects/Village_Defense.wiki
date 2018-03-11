@@ -1,1 +1,1 @@
-© 2018 [Village Defense 3](https://www.spigotmc.org/resources/village-defence-1-8-8-and-1-12-only.41869/) | Maintained by [Plajer](https://www.spigotmc.org/members/plajer.423193/)
+© 2018 [Village Defense 3](https://www.spigotmc.org/resources/village-defence-1-8-8-and-1-12-only.41869/) | Created and maintained by [Plajer](https://www.spigotmc.org/members/plajer.423193/)
