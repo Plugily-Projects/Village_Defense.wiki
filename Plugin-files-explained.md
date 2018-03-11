@@ -7,6 +7,8 @@ Basic files
 * kits.yml
 * mysql.yml
 * rewards.yml
+* stats.yml
 
 Additional content
 * Language and l10n (locale)
+* Stats storage types
