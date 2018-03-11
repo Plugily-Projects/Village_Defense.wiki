@@ -1,7 +1,12 @@
-# Plugin files - explained
+# Plugin files - explained (a.k.a Plugin configuration section)
 
 ## Table of contents
+Basic files
+* arenas.yml
 * config.yml
 * kits.yml
-* motd.yml
+* mysql.yml
 * rewards.yml
+
+Additional content
+* Language and l10n (locale)
