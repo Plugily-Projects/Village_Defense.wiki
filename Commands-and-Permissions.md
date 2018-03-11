@@ -37,8 +37,7 @@
 | /vda setprice [amount]             | villagedefense.admin.setprice                                    | Sets price of holding item (use this for shop otherwise item won't work) | Player                                             |
 
 ## Basic permissions
-Basic premissions are default permissions for games.
-Default permissions can be found in config.yml
+Basic premissions are default permissions for games. Default permissions can be found in **config.yml**
 ```yaml
 Basic-Permissions:
   Full-Games-Permission: "villagedefense.fullgames"
@@ -49,7 +48,11 @@ Basic-Permissions:
   Join-Permission: "villagedefense.join.<arena>"
 ```
 Full-Games-Permission - Permission to join full arenas
+
 Vip-Permission - Gives permission to **donator kits**, joining **full games** and getting **50% more orbs**
+
 Mvp-Permission - Same as `Vip-Permission` but gives **100% more orbs**
+
 Elite-Permission - Same as `Vip-Permission` but gives **150% more orbs**
+
 Arena-Edit-Permission - Permission for creating arenas, overrides disabled commands option via config.yml
