@@ -4,6 +4,7 @@
 ## Table of contents
 * [API Events](https://github.com/Plajer/Village_Defense/wiki/API#events)
 * [Stats storage](https://github.com/Plajer/Village_Defense/wiki/API#stats-storage)
+* Kit registry
 
 **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
