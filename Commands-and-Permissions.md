@@ -2,7 +2,7 @@
 
 ## Table of contents
 * [Commands & Permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#commands-and-permissions)
-* [Basic permissions]https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#basic-permissions)
+* [Basic permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#basic-permissions)
 * Custom permissions
 
 ***
