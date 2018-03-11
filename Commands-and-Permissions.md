@@ -2,7 +2,7 @@
 
 ## Table of contents
 * [Commands & Permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#commands-and-permissions)
-* Basic permissions (via config.yml)
+* [Basic permissions (via config.yml)]https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#basic-permissions)
 * Custom permissions
 
 ***
@@ -35,3 +35,21 @@
 | /vda addorbs [amount] (player)     | villagedefense.admin.addorbs villagedefense.admin.addorbs.others | Adds orbs (game currency) to you / specified player                      | Player / Console when player argument is specified |
 | /vda setwave [number]              | villagedefense.admin.setwave                                     | Sets wave of game                                                        | Player                                             |
 | /vda setprice [amount]             | villagedefense.admin.setprice                                    | Sets price of holding item (use this for shop otherwise item won't work) | Player                                             |
+
+## Basic permissions
+Basic premissions are default permissions for games.
+Default permissions can be found in config.yml
+```yaml
+Basic-Permissions:
+  Full-Games-Permission: "villagedefense.fullgames"
+  Vip-Permission: "villagedefense.vip"
+  Mvp-Permission: "villagedefense.mvp"
+  Elite-Permission: "villagedefense.elite"
+  Arena-Edit-Permission: "villagedefense.edit"
+  Join-Permission: "villagedefense.join.<arena>"
+```
+Full-Games-Permission - Permission to join full arenas
+Vip-Permission - Gives permission to **donator kits**, joining **full games** and getting **50% more orbs**
+Mvp-Permission - Same as `Vip-Permission` but gives **100% more orbs**
+Elite-Permission - Same as `Vip-Permission` but gives **150% more orbs**
+Arena-Edit-Permission - Permission for creating arenas, overrides disabled commands option via config.yml
