@@ -2,7 +2,7 @@
 ### **General**
 * [Commands and Permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions)
 * [Maps](https://github.com/Plajer/Village_Defense/wiki/Village-Defense-maps)
-* Addons (soon)
+* [Addons](https://github.com/Plajer/Village_Defense/wiki/Addons)
 
 ### **Support**
 * [Setup](https://github.com/Plajer/Village_Defense/wiki/setup)
