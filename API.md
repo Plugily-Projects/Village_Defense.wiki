@@ -12,7 +12,7 @@
 * [VillageGameJoinAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable)
 * [VillageGameLeaveAttemptEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegameleaveattemptevent)
 * [VillageGameStartEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamestartevent)
-* VillageGameStopEvent
+* [VillageGameStopEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamestopevent)
 * VillagePlayerChooseKitEvent
 * VillageWaveEndEvent
 * VillageWaveStartEvent
@@ -56,7 +56,7 @@ Event is called when arena starts.
     }
 ```
 
-> **event#getArena()** - returns event game instance
+> **event#getArena()** - returns event arena
 
 ***
 
@@ -75,7 +75,28 @@ Event is called when player is trying to leave an arena.
 
 > **event#getPlayer()** - returns player involved in this event
 
-> **event#getArena()** - returns existing game instance what player is attempting to leave
+> **event#getArena()** - returns existing arena what player is attempting to leave
+
+
+***
+
+
+### **VillageGameStopEvent**
+
+Event is called when game is stopped.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGamestop(VillageGameStopEvent e){
+        for(Player p : e.getArena().getPlayers()){
+            p.sendMessage("You've lost the game! Maybe play again?");
+        }
+    }
+```
+
+> **event#getArena()** - returns existing arena that is stopped
+
 
 # Stats storage
 
