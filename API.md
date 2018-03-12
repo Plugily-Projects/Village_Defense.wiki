@@ -25,7 +25,7 @@
 Event is called when player is trying to join an arena.
 
 **Example:**
-```
+```java
     @EventHandler
     public void onGameJoin(VillageGameJoinAttemptEvent e){
         e.getPlayer().sendMessage("You have joined " + e.getTargetArena().getID());
@@ -47,7 +47,7 @@ Event is called when player is trying to join an arena.
 Event is called when arena starts.
 
 **Example:**
-```
+```java
     @EventHandler
     public void onGameStart(VillageGameStartEvent e){
         for(Player p : e.getArena().getPlayers()){
@@ -66,7 +66,7 @@ Event is called when arena starts.
 Event is called when player is trying to leave an arena.
 
 **Example:**
-```
+```java
     @EventHandler
     public void onGameQuit(VillageGameLeaveAttemptEvent e){
         e.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
@@ -80,7 +80,7 @@ Event is called when player is trying to leave an arena.
 # Stats storage
 
 ## Table of contents
-* [Retrieving online players stats](https://github.com/Plajer/Village_Defense/wiki/API#retrieving-online-players-stats
+* [Retrieving online players stats](https://github.com/Plajer/Village_Defense/wiki/API#retrieving-online-players-stats)
 * Retrieving offline players stats (soon)
 * [Statistic types](https://github.com/Plajer/Village_Defense/wiki/API#available-statistic-types)
 
@@ -89,7 +89,7 @@ Event is called when player is trying to leave an arena.
 You can easily get online players stats using VD3 API - Stats Storage class.
 
 **Example:**
-```
+```java
     public int getZombieKills(Player p){
         return StatsStorage.getUserStats(p, StatsStorage.StatisticType.KILLS);
     }
