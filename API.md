@@ -78,4 +78,31 @@ Event is called when player is trying to leave an arena.
 > **event#getArena()** - returns existing game instance what player is attempting to leave
 
 # Stats storage
-This part of wiki will be finished later!
+
+## Table of contents
+* [Retrieving online players stats](https://github.com/Plajer/Village_Defense/wiki/API#retrieving-online-players-stats
+* Retrieving offline players stats (soon)
+* [Statistic types](https://github.com/Plajer/Village_Defense/wiki/API#available-statistic-types)
+
+### **Retrieving online players stats**
+
+You can easily get online players stats using VD3 API - Stats Storage class.
+
+**Example:**
+```
+    public int getZombieKills(Player p){
+        return StatsStorage.getUserStats(p, StatsStorage.StatisticType.KILLS);
+    }
+```
+
+Very easy, right?
+
+### **Available statistic types**
+| Statistic name (enum) | Statistic identifier (string) (for advanced things) | Type |
+|-----------------------|-----------------------------------------------------|------|
+| KILLS                 | kills                                               | int  |
+| DEATHS                | deaths                                              | int  |
+| GAMES_PLAYED          | gamesplayed                                         | int  |
+| HIGHEST_WAVE          | highestwave                                         | int  |
+| LEVEL                 | level                                               | int  |
+| XP                    | xp                                                  | int  |
