@@ -22,13 +22,13 @@
 
 ### **VillageGameJoinAttemptEvent** (**Cancellable**)
 
-Event is called when player is trying to join a game instance.
+Event is called when player is trying to join an arena.
 
 **Example:**
 ```
     @EventHandler
     public void onGameJoin(VillageGameJoinAttemptEvent e){
-        e.getPlayer().sendMessage("You have joined " + e.getTargetGameInstance().getID());
+        e.getPlayer().sendMessage("You have joined " + e.getTargetArena().getID());
         e.setCancelled(true);
         e.getPlayer().sendMessage("Or maybe not? :D");
     }
@@ -36,7 +36,7 @@ Event is called when player is trying to join a game instance.
 
 > **event#getPlayer()** - returns player involved in this event
 
-> **event#getTargetGameInstance()** - returns existing game instance where player is attempting to join
+> **event#getTargetArena()** - returns existing arena where player is attempting to join
 
 
 ***
@@ -44,38 +44,38 @@ Event is called when player is trying to join a game instance.
 
 ### **VillageGameStartEvent**
 
-Event is called when game instance starts.
+Event is called when arena starts.
 
 **Example:**
 ```
     @EventHandler
     public void onGameStart(VillageGameStartEvent e){
-        for(Player p : e.getGameInstance().getPlayers()){
+        for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Game has started!");
         }
     }
 ```
 
-> **event#getGameInstance()** - returns event game instance
+> **event#getArena()** - returns event game instance
 
 ***
 
 
 ### **VillageGameLeaveAttemptEvent**
 
-Event is called when player is trying to leave a game instance.
+Event is called when player is trying to leave an arena.
 
 **Example:**
 ```
     @EventHandler
     public void onGameQuit(VillageGameLeaveAttemptEvent e){
-        e.getPlayer().sendMessage("You have quitted" + e.getGameInstance().getID());
+        e.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
     }
 ```
 
 > **event#getPlayer()** - returns player involved in this event
 
-> **event#getGameInstance()** - returns existing game instance what player is attempting to leave
+> **event#getArena()** - returns existing game instance what player is attempting to leave
 
 # Stats storage
 This part of wiki will be finished later!
