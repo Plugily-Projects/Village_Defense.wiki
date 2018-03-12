@@ -4,7 +4,7 @@
 ## Table of contents
 * [API Events](https://github.com/Plajer/Village_Defense/wiki/API#events)
 * [Stats storage](https://github.com/Plajer/Village_Defense/wiki/API#stats-storage)
-* Kit registry
+* [Kit registry](https://github.com/Plajer/Village_Defense/wiki/API#kit-registry)
 
 **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
@@ -131,3 +131,45 @@ Very easy, right?
 | HIGHEST_WAVE          | highestwave                                         | int  |
 | LEVEL                 | level                                               | int  |
 | XP                    | xp                                                  | int  |
+
+# Kit registry
+Registering new kit is quite simple.
+We need to implement all methods from abstract Kit class and edit it by yourself.
+After that just register it via KitRegistry.
+
+**Example:**
+```java
+        //This kit will be premium
+        Kit supporter = new PremiumKit() {
+            //We need to implement methods from abstract Kit class
+
+            //Permissions needed to unlock kit, if kit is free just return true
+            @Override
+            public boolean isUnlockedByPlayer(Player p) {
+                return p.hasPermission("my.super.kit");
+            }
+
+            //Items given on game start
+            @Override
+            public void giveKitItems(Player player) {
+                player.getInventory().addItem(new ItemStack(Material.IRON_AXE, 1));
+                player.getInventory().addItem(new ItemStack(Material.GOLDEN_APPLE, 5));
+            }
+
+            //Material represented by this kit in kit menu. Must be unique!
+            @Override
+            public Material getMaterial() {
+                return Material.GOLDEN_APPLE;
+            }
+
+            //Items given every next wave
+            @Override
+            public void reStock(Player player) {
+                player.getInventory().addItem(new ItemStack(Material.GOLDEN_APPLE, 1));
+            }
+        };
+        //Now just set kit name and description and register it via KitRegistry
+        supporter.setName("Supporter");
+        supporter.setDescription(new String[]{ChatColor.GREEN + "My super description"});
+        KitRegistry.registerKit(supporter);
+```
