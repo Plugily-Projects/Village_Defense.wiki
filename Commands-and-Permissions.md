@@ -3,20 +3,20 @@
 ## Table of contents
 * [Commands & Permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#commands-and-permissions)
 * [Basic permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#basic-permissions)
-* Custom permissions
+* [Custom permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#custom-permissions)
 
 ***
 
 ## Commands and permissions
 `[required argument]    (optional argument)`
-### Player commands
+### 🔵 Player commands
 | Command          | Permission                                                     | Description                                                 |
 |------------------|----------------------------------------------------------------|-------------------------------------------------------------|
 | /vd join [arena] | villagedefense.join.<arena> villagedefense.join.* (all arenas) | Joins specified arena                                       |
 | /vd stats (online player)        | none                                                           | Shows your stats                                            |
 | /vd leave        | none                                                           | Quits current game. You can disable game quit in config.yml |
 
-### Admin commands
+### 🔴 Admin commands
 **You can use `villagedefense.admin.*` permission to give all admin commands permission**
 
 | Command                            | Permission                                                       | Description                                                              | Vaild executors                                    |
@@ -49,12 +49,33 @@ Basic-Permissions:
   Arena-Edit-Permission: "villagedefense.edit"
   Join-Permission: "villagedefense.join.<arena>"
 ```
-Full-Games-Permission - Permission to join full arenas
+**Full-Games-Permission** - Permission to join full arenas
 
-Vip-Permission - Gives permission to **donator kits**, joining **full games** and getting **50% more orbs**
+**Vip-Permission** - Gives permission to **donator kits**, joining **full games** and getting **50% more orbs**
 
-Mvp-Permission - Same as `Vip-Permission` but gives **100% more orbs**
+**Mvp-Permission** - Same as `Vip-Permission` but gives **100% more orbs**
 
-Elite-Permission - Same as `Vip-Permission` but gives **150% more orbs**
+**Elite-Permission** - Same as `Vip-Permission` but gives **150% more orbs**
 
-Arena-Edit-Permission - Permission for creating arenas, overrides disabled commands option via config.yml
+**Arena-Edit-Permission** - Permission for creating arenas, overrides disabled commands option via config.yml
+
+## Custom permissions
+Custom permissions are used for giving your players more orbs in game.
+Nothing more, nothing less.
+
+Custom permissions can be set up in **config.yml**:
+```yaml
+CustomPermissions:
+  player.booster: 10
+  vip.booster: 100
+  staff.booster: 1000
+```
+
+**player.booster** - Gives player with this permission 10% more orbs on pickup
+
+**vip.booster** - Gives player 100% more orbs
+
+**staff.booster** - 1000% more orbs
+
+### 💡 Permissions can be combined!
+Giving player permission **player.booster** and **vip.booster** will receive 110% more orbs on pickup!
