@@ -118,6 +118,10 @@ You can easily get online players stats using VD3 API - Stats Storage class.
 
 Very easy, right?
 
+
+***
+
+
 ### **Available statistic types**
 | Statistic name (enum) | Statistic identifier (string) (for advanced things) | Type |
 |-----------------------|-----------------------------------------------------|------|
