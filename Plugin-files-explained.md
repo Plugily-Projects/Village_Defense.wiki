@@ -1,7 +1,7 @@
 # Plugin files - explained (a.k.a Plugin configuration section)
 
 ## Table of contents
-Basic files
+**Basic files**
 * arenas.yml
 * config.yml
 * kits.yml
@@ -9,7 +9,7 @@ Basic files
 * rewards.yml
 * stats.yml
 
-[Additional content](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#additional-content)
+**Additional content**
 * [Language and l10n (locale)](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#language-and-locales)
 * Stats storage types
 
