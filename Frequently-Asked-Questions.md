@@ -3,6 +3,7 @@
 ## Table of contents
 * [How to setup the shop?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-to-setup-the-shop)
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
+* [Players can't join through signs](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
 * language.yml file is empty!
 * Can I set up secret well?
 * [What's new in VD 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
@@ -11,6 +12,8 @@
 
 ### How to setup the shop?
 If you follow [this tutorial](https://github.com/Plajer/Village_Defense/wiki/setup) you will setup it properly.
+
+***
 
 ### Supported versions of Village Defense 3
 Supported versions are currently 1.8.x, 1.9.2, 1.11.x, 1.12 - 1.12.2.
@@ -26,6 +29,17 @@ Your server version is not supported by Village Defense!
 Sadly, we must shut off. Maybe you consider changing your server version?
 ```
 
+***
+
+### Players can't join through signs
+This is very common problem in every minigame plugin.
+
+It's **caused by spawn protection** feature in vanilla Minecraft.
+
+To disable this go to **server.properties** and change **spawn-protection** value **to 0**.
+
+***
+
 ### What's new in VD 3?
 There are many **major and minor changes** in Village Defense 3.
 
@@ -39,6 +53,8 @@ Primary changes:
 * Golem upgrades
 * Revamped commands entirely
 * And many other fixes and additions...
+
+***
 
 ### How can I donate you?
 If you really like my work you can donate me here: https://www.paypal.me/Plajer
