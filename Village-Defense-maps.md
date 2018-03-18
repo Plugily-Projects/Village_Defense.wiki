@@ -7,7 +7,7 @@ In this section, you can download some additional maps for your server.
 * Custom map 3 (to do)
 
 ## Small Village
-**Download link:** http://www.mediafire.com/file/dfki7p99k0c6zrb/Small_Village.zip
+**Download link:** http://www.mediafire.com/file/1c9k7h71wuu1rs1/SmallVillage.zip
 
 **Screenshots:**
 
