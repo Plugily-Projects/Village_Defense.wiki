@@ -6,7 +6,7 @@
 * language.yml file is empty!
 * Can I set up secret weel?
 * What's new in VD 3?
-* Can I donate you?
+* [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
 
 ### Supported versions of Village Defense 3
@@ -22,3 +22,8 @@ If your plugin doesn't startup and you don't have this version you're receiving 
 Your server version is not supported by Village Defense!
 Sadly, we must shut off. Maybe you consider changing your server version?
 ```
+
+### How can I donate you?
+If you really like my work you can donate me here: https://www.paypal.me/Plajer
+
+If you are on my discord server I'll give you **Donator** role too.
