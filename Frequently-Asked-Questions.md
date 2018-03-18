@@ -1,13 +1,16 @@
 # Frequently Asked Questions
 
 ## Table of contents
-* How to setup the shop?
+* [How to setup the shop?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-to-setup-the-shop)
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * language.yml file is empty!
 * Can I set up secret weel?
 * What's new in VD 3?
 * [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
+
+### How to setup the shop?
+If you follow [this tutorial](https://github.com/Plajer/Village_Defense/wiki/setup) you will setup it properly.
 
 ### Supported versions of Village Defense 3
 Supported versions are currently 1.8.x, 1.9.2, 1.11.x, 1.12 - 1.12.2.
