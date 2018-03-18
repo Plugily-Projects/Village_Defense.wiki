@@ -2,10 +2,10 @@
 
 ## Table of contents
 **Basic files**
-* arenas.yml
+* [arenas.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#arenasyml)
 * config.yml
 * kits.yml
-* mysql.yml
+* [mysql.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#mysqlyml)
 * rewards.yml
 * stats.yml
 
@@ -14,6 +14,19 @@
 * Stats storage types
 
 ***
+
+## Basic files
+
+### arenas.yml
+This file is only for in-game usage. It's not recommended to edit it while server is on!
+File contains all informations about created arenas.
+
+### mysql.yml
+Here you can set up MySQL plugin configuration.
+You need to enable MySQL first in **config.yml**. Set **DatabaseActivated** option to **true**.
+
+**This is mysql.yml file with explanations of individual options.**
+![](https://i.imgur.com/kH0ZMRZ.png)
 
 ## Additional content
 
