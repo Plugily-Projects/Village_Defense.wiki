@@ -11,7 +11,7 @@ In this section, you can download some additional maps for your server.
 
 **Screenshots:**
 
-![](https://www.spigotmc.org/attachments/2017-11-14_15-39-24-png.295519/)
+![](https://i.imgur.com/yIJA5Ad.png)
 
 ## Village
 **Download link:** http://www.mediafire.com/file/poyxpykscbv4v8a/Village.zip
