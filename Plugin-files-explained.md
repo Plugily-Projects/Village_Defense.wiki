@@ -21,6 +21,8 @@
 This file is only for in-game usage. It's not recommended to edit it while server is on!
 File contains all informations about created arenas.
 
+***
+
 ### mysql.yml
 Here you can set up MySQL plugin configuration.
 You need to enable MySQL first in **config.yml**. Set **DatabaseActivated** option to **true**.
