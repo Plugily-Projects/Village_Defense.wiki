@@ -21,4 +21,4 @@ In this section, you can download some additional maps for your server.
 ![](https://i.imgur.com/ER9CMB1.jpg)
 
 ## Custom map 3
-Custom map 3 will be available to buy soon!
+Custom map 3 will be available to download soon!
