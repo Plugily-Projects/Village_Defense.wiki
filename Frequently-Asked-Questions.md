@@ -27,7 +27,8 @@ Sadly, we must shut off. Maybe you consider changing your server version?
 ```
 
 ### What's new in VD 3?
-There are **major changes** in Village Defense 3.
+There are many **major and minor changes** in Village Defense 3.
+
 Primary changes:
 * Entire code refactor and improvement
 * Support for 1.9.2 and 1.11 versions
