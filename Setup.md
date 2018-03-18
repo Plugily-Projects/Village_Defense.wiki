@@ -1,4 +1,3 @@
-# How to setup Village Defense arena?
-Tutorial here:
+## How to setup Village Defense arena?
 
-[![Tutorial](http://img.youtube.com/vi/PdNiJWLs5ho/0.jpg)](http://www.youtube.com/watch?v=PdNiJWLs5ho "How to setup arena")
+[![Tutorial](http://img.youtube.com/vi/opRAhehMS2M/0.jpg)](https://www.youtube.com/watch?v=opRAhehMS2M "How to setup arena")
