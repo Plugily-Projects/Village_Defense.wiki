@@ -3,7 +3,8 @@
 ## Table of contents
 **Basic files**
 * [arenas.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#arenasyml)
-* config.yml
+* bungee.yml
+* [config.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#configyml)
 * kits.yml
 * [mysql.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#mysqlyml)
 * rewards.yml
@@ -20,6 +21,16 @@
 ### arenas.yml
 This file is only for in-game usage. It's not recommended to edit it while server is on!
 File contains all informations about created arenas.
+
+***
+
+### config.yml
+config.yml is very well commented. No need to explain more any part of it.
+
+For customizing custom permissions check out [this section](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#custom-permissions).
+
+**Part of config.yml**
+![](https://i.imgur.com/nXzn2FF.png)
 
 ***
 
