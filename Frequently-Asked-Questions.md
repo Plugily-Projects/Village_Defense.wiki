@@ -4,7 +4,7 @@
 * [How to setup the shop?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-to-setup-the-shop)
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * [Players can't join through signs](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
-* language.yml file is empty!
+* [language.yml file is empty!](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#languageyml-file-is-empty)
 * [Can I set up secret well?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#can-i-set-up-secret-well)
 * [What's new in VD 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
 * [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
@@ -29,6 +29,14 @@ If players throw there enough rotten flesh they will get extra heart.
 **First heart:** 50 rotten flesh needed
 
 **Next hearts:** bonus hearts * in-game players size + 10
+
+***
+
+### language.yml file is empty
+This problem is caused mainly when you try to delete this file before you restart the server.
+
+#### Always delete VD 3 files when server is stopped. It's recommended too to edit them manually when server is stopped.
+
 
 ***
 
