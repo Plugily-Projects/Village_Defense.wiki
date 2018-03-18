@@ -5,7 +5,7 @@
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * language.yml file is empty!
 * Can I set up secret weel?
-* What's new in VD 3?
+* [What's new in VD 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
 * [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
 
@@ -25,6 +25,19 @@ If your plugin doesn't startup and you don't have this version you're receiving 
 Your server version is not supported by Village Defense!
 Sadly, we must shut off. Maybe you consider changing your server version?
 ```
+
+### What's new in VD 3?
+There are **major changes** in Village Defense 3.
+Primary changes:
+* Entire code refactor and improvement
+* Support for 1.9.2 and 1.11 versions
+* Implemented VillageAPI to create external addons
+* New kits and translations
+* Few locales support (German and Polish)
+* Creation of wiki (this wiki)
+* Golem upgrades
+* Revamped commands entirely
+* And many other fixes and additions...
 
 ### How can I donate you?
 If you really like my work you can donate me here: https://www.paypal.me/Plajer
