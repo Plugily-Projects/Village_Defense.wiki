@@ -3,16 +3,13 @@
 ## Table of contents
 **Basic files**
 * [arenas.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#arenasyml)
-* bungee.yml
+* [bungee.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#bungeeyml)
 * [config.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#configyml)
-* kits.yml
 * [mysql.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#mysqlyml)
-* rewards.yml
-* stats.yml
 
 **Additional content**
 * [Language and l10n (locale)](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#language-and-locales)
-* Stats storage types
+* [Stats storage types](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#stats-storage-types)
 
 ***
 
@@ -24,12 +21,21 @@ File contains all informations about created arenas.
 
 ***
 
+### bungee.yml
+BungeeCord configuration is there. You must enable bungee support first in **config.yml**. Set **BungeeActivated** to **true **to enable it.
+
+### What is MOTD Manager?
+MOTD Manager modifies server's motd to make it readable by Server Bungeecord systems like [Timo Cloud](https://www.spigotmc.org/resources/timocloud-the-most-efficient-cloud-system.53757/) and [Bungee Signs](https://www.spigotmc.org/resources/bungeesigns.6563/). MOTD is based on game state if that option is enabled.
+
+***
+
 ### config.yml
 config.yml is very well commented. No need to explain more any part of it.
 
 For customizing custom permissions check out [this section](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#custom-permissions).
 
 **Part of config.yml**
+
 ![](https://i.imgur.com/nXzn2FF.png)
 
 ***
@@ -58,3 +64,10 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 * default (English)
 * pl (Polish/Polski)
 * de (German/Deutsch) (by Tigerkatze)
+
+***
+
+### Stats storage types
+**Current stats storage types for player statistics:**
+* Flat file (.yml) - enabled by default
+* MySQL (database) - can be enabled in config.yml (see [mysql.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#mysqlyml))
