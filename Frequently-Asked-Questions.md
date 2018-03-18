@@ -4,7 +4,7 @@
 * [How to setup the shop?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-to-setup-the-shop)
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * language.yml file is empty!
-* Can I set up secret weel?
+* Can I set up secret well?
 * [What's new in VD 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
 * [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
