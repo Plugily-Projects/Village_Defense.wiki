@@ -5,13 +5,30 @@
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * [Players can't join through signs](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
 * language.yml file is empty!
-* Can I set up secret well?
+* [Can I set up secret well?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#can-i-set-up-secret-well)
 * [What's new in VD 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
 * [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
 
 ### How to setup the shop?
 If you follow [this tutorial](https://github.com/Plajer/Village_Defense/wiki/setup) you will setup it properly.
+
+***
+
+### Can I set up secret well?
+Secret well is needed to throw out rotten flesh there.
+If players throw there enough rotten flesh they will get extra heart.
+
+**How it should be created:**
+![](https://i.imgur.com/SAoUarT.png)
+
+(2x2 hoppers and water above them)
+
+**Number of needed rotten flesh is based on simple algorithm:**
+
+**First heart:** 50 rotten flesh needed
+
+**Next hearts:** bonus hearts * in-game players size + 10
 
 ***
 
