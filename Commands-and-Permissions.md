@@ -78,4 +78,4 @@ CustomPermissions:
 **staff.booster** - 1000% more orbs
 
 ### 💡 Permissions can be combined!
-Giving player permission **player.booster** and **vip.booster** will receive 110% more orbs on pickup!
+Giving player permission **player.booster** and **vip.booster** will receive 110% more orbs on the pickup!
