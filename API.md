@@ -22,7 +22,7 @@
 
 ### **VillageGameJoinAttemptEvent** (**Cancellable**)
 
-Event is called when player is trying to join an arena.
+The event is called when a player is trying to join an arena.
 
 **Example:**
 ```java
@@ -44,7 +44,7 @@ Event is called when player is trying to join an arena.
 
 ### **VillageGameStartEvent**
 
-Event is called when arena starts.
+The event is called when arena starts.
 
 **Example:**
 ```java
@@ -63,7 +63,7 @@ Event is called when arena starts.
 
 ### **VillageGameLeaveAttemptEvent**
 
-Event is called when player is trying to leave an arena.
+The event is called when a player is trying to leave an arena.
 
 **Example:**
 ```java
@@ -83,7 +83,7 @@ Event is called when player is trying to leave an arena.
 
 ### **VillageGameStopEvent**
 
-Event is called when game is stopped.
+The event is called when a game is stopped.
 
 **Example:**
 ```java
@@ -143,7 +143,7 @@ After that just register it via KitRegistry.
         Kit supporter = new PremiumKit() {
             //We need to implement methods from abstract Kit class
 
-            //Permissions needed to unlock kit, if kit is free just return true
+            //Permissions needed to unlock it, if it is free just return true
             @Override
             public boolean isUnlockedByPlayer(Player p) {
                 return p.hasPermission("my.super.kit");
@@ -156,7 +156,7 @@ After that just register it via KitRegistry.
                 player.getInventory().addItem(new ItemStack(Material.GOLDEN_APPLE, 5));
             }
 
-            //Material represented by this kit in kit menu. Must be unique!
+            //Material represented by this kit in the kit menu. Must be unique!
             @Override
             public Material getMaterial() {
                 return Material.GOLDEN_APPLE;
