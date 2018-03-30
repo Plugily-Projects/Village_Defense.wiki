@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ## Table of contents
-* [How to setup the shop?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-to-setup-the-shop)
+* [How to setup the shop?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-to-set-up-the-shop)
 * [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * [Players can't join through signs](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
 * [language.yml file is empty!](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#languageyml-file-is-empty)
@@ -10,14 +10,14 @@
 * [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
 
-### How to setup the shop?
+### How to set up the shop?
 If you follow [this tutorial](https://github.com/Plajer/Village_Defense/wiki/setup) you will setup it properly.
 
 ***
 
 ### Can I set up secret well?
 Secret well is needed to throw out rotten flesh there.
-If players throw there enough rotten flesh they will get extra heart.
+If players throw there enough rotten flesh they will get an extra heart.
 
 **How it should be created:**
 ![](https://i.imgur.com/SAoUarT.png)
@@ -35,7 +35,7 @@ If players throw there enough rotten flesh they will get extra heart.
 ### language.yml file is empty
 This problem is caused mainly when you try to delete this file before you restart the server.
 
-#### Always delete VD 3 files when server is stopped. It's recommended too to edit them manually when server is stopped.
+#### Always delete VD 3 files when the server is stopped. It's recommended too to edit them manually when the server is stopped.
 
 
 ***
@@ -57,7 +57,7 @@ Sadly, we must shut off. Maybe you consider changing your server version?
 ***
 
 ### Players can't join through signs
-This is very common problem in every minigame plugin.
+This is a very common problem in every minigame plugin.
 
 It's **caused by spawn protection** feature in vanilla Minecraft.
 
@@ -71,7 +71,7 @@ There are many **major and minor changes** in Village Defense 3.
 Primary changes:
 * Entire code refactor and improvement
 * Support for 1.9.2 and 1.11 versions
-* Implemented VillageAPI to create external addons
+* Implemented VillageAPI to create external add-ons
 * New kits and translations
 * Few locales support (German and Polish)
 * Creation of wiki (this wiki)
