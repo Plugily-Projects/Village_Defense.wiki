@@ -1,0 +1,55 @@
+# Useful tips for your server
+This section contains some useful tips to enhance your Village Defense server!
+These tips **should be EULA friendly, but may not**! 
+
+**Let's start taking profit from our server!**
+
+## Table of contents
+* [Buyable kits for coins](https://github.com/Plajer/Village_Defense/wiki/Tips#buyable-kits-for-coins)
+* [Global server boosters](https://github.com/Plajer/Village_Defense/wiki/Tips#global-server-boosters)
+
+***
+
+### Buyable kits for coins
+**Required plugins:** ChestCommands GUI (or other), Vault, Permissions plugin, [Any plugin that gives money for mobs killing](http://lmgtfy.com/?q=spigot+money+mob+drops+plugin)
+
+Using ChestCommands GUI you can create menu like that:
+![](https://i.imgur.com/hl8E7nj.png)
+
+Just create good-looking GUI via Chest Commands, set item prices (requires Vault) and in command to execute use command from your permissions plugin.
+
+**Example:**
+```yaml
+cleaner-buy:
+    ID: magma_cream
+    COMMAND: 'console: pex user {player} add villagedefense.kit.cleaner;tell &eThanks for purchase!' #for PermissionsEx
+    #COMMAND: 'console: lp user {player} permission set villagedefense.kit.cleaner true;tell &eThanks for purchase!' #for LuckPerms
+    LORE:
+       - '&7Clean map very fast and easy!'
+       - '&7Click to buy for &e&l3000 coins'
+    POSITION-X: 2
+    POSITION-Y: 2
+```
+
+***
+
+### Global server boosters
+**Requirements:** Web store (ex. Buycraft), Permissions plugin
+
+Using [Custom permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#custom-permissions) you can create global server boosters for your server!
+
+**1. Create new custom permission in config.yml**
+```yaml
+CustomPermissions:
+  server.booster: 100
+```
+
+Everyone who has this permission will receive 100% more orbs in-game.
+
+**2. Add new item to your web store**
+
+Create new item in your store with command:
+* `lp group %your_default_group% permission settemp server.booster 12h` for **LuckPerms**
+* `pex group %your_default_group% timed add server.booster 43200 *` for **PermissionsEx**
+
+**3. Profit**
