@@ -41,7 +41,7 @@ In overall it looks like this:
 
 ![](https://i.imgur.com/hYFpLtK.png)
 
-**3.** Profit
+**3. Profit**
 
 ***
 
