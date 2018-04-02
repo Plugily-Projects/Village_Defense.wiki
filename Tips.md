@@ -63,6 +63,7 @@ Everyone who has this permission will receive **100% more orbs** in-game.
 Create new item in your store with command:
 * `lp group %your_default_group% permission settemp server.booster 12h` for **LuckPerms**
 * `pex group %your_default_group% timed add server.booster 43200 *` for **PermissionsEx**
+
 This command will give you **12 hour** server booster for your default group.
 
 **3. Profit**
