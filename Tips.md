@@ -13,7 +13,7 @@ These tips **should be EULA friendly, but may not**!
 ### Buyable kits for coins
 **Required plugins:** ChestCommands GUI (or other), Vault, Permissions plugin, [Any plugin that gives money for mobs killing](http://lmgtfy.com/?q=spigot+money+mob+drops+plugin)
 
-Using ChestCommands GUI you can create menu like that:
+**1.** Using ChestCommands GUI you can create menu like that:
 ![](https://i.imgur.com/hl8E7nj.png)
 
 Just create good-looking GUI via Chest Commands, set item prices (requires Vault) and in command to execute use command from your permissions plugin.
@@ -31,6 +31,18 @@ cleaner-buy:
     POSITION-Y: 2
 ```
 
+**2.** Edit kit descriptions in language.yml
+
+Go to language.yml and modify descriptions of kits that you're selling via shop above.
+Add information that kit is available to buy for coins. **You must add enough spaces to wrap this line to next line.**
+![](https://i.imgur.com/ALkgKO9.png)
+
+In overall it looks like this:
+
+![](https://i.imgur.com/hYFpLtK.png)
+
+**3.** Profit
+
 ***
 
 ### Global server boosters
@@ -38,7 +50,7 @@ cleaner-buy:
 
 Using [Custom permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#custom-permissions) you can create global server boosters for your server!
 
-**1. Create new custom permission in config.yml**
+**1**. Create new custom permission in config.yml
 ```yaml
 CustomPermissions:
   server.booster: 100
@@ -46,7 +58,7 @@ CustomPermissions:
 
 Everyone who has this permission will receive 100% more orbs in-game.
 
-**2. Add new item to your web store**
+**2.** Add new item to your web store
 
 Create new item in your store with command:
 * `lp group %your_default_group% permission settemp server.booster 12h` for **LuckPerms**
