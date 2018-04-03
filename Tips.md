@@ -22,8 +22,8 @@ Just create good-looking GUI via Chest Commands, set item prices (requires Vault
 ```yaml
 cleaner-buy:
     ID: magma_cream
-    COMMAND: 'console: pex user {player} add villagedefense.kit.cleaner;tell &eThanks for purchase!' #for PermissionsEx
-    #COMMAND: 'console: lp user {player} permission set villagedefense.kit.cleaner true;tell &eThanks for purchase!' #for LuckPerms
+    COMMAND: 'console: pex user {player} add villagedefense.kit.cleaner;tell: &eThanks for purchase!' #for PermissionsEx
+    #COMMAND: 'console: lp user {player} permission set villagedefense.kit.cleaner true;tell: &eThanks for purchase!' #for LuckPerms
     LORE:
        - '&7Clean map very fast and easy!'
        - '&7Click to buy for &e&l3000 coins'
