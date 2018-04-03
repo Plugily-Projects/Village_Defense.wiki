@@ -27,6 +27,7 @@ cleaner-buy:
     LORE:
        - '&7Clean map very fast and easy!'
        - '&7Click to buy for &e&l3000 coins'
+    PRICE: 3000
     POSITION-X: 2
     POSITION-Y: 2
 ```
