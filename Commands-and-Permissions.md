@@ -63,19 +63,21 @@ Basic-Permissions:
 Custom permissions are used for giving your players more orbs in game.
 Nothing more, nothing less.
 
+**WARNING:** Creating permissions using dots (.) WILL cause weird behaviour, do not use them.
+
 Custom permissions can be set up in **config.yml**:
 ```yaml
 CustomPermissions:
-  player.booster: 10
-  vip.booster: 100
-  staff.booster: 1000
+  player-booster: 10
+  vip-booster: 100
+  staff-booster: 1000
 ```
 
-**player.booster** - Gives player with this permission 10% more orbs on pickup
+**player-booster** - Gives player with this permission 10% more orbs on pickup
 
-**vip.booster** - Gives player 100% more orbs
+**vip-booster** - Gives player 100% more orbs
 
-**staff.booster** - 1000% more orbs
+**staff-booster** - 1000% more orbs
 
 ### 💡 Permissions can be combined!
 Giving player permission **player.booster** and **vip.booster** will receive 110% more orbs on the pickup!
