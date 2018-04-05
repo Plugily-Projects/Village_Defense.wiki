@@ -18,7 +18,10 @@ Just put it on lobby server and configure it!
 ***Addon is not made by VD3 staff and bugs/features should be reported to plugin's author!***
 
 ## Custom kits addon
+![](https://i.imgur.com/J4GTkJA.png)
+
 This addon extends Village Defense features allowing you to implement your own custom kits.
 
-**Price:** 3.50€
+**This addon is premium!**
+
 **Download:** https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/
