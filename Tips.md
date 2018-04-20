@@ -54,7 +54,7 @@ Using [Custom permissions](https://github.com/Plajer/Village_Defense/wiki/Comman
 **1**. Create new custom permission in config.yml
 ```yaml
 CustomPermissions:
-  server.booster: 100
+  server-booster: 100
 ```
 
 Everyone who has this permission will receive **100% more orbs** in-game.
