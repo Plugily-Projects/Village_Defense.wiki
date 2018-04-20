@@ -6,6 +6,7 @@
 * [Players can't join through signs](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
 * [language.yml file is empty!](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#languageyml-file-is-empty)
 * [Can I set up secret well?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#can-i-set-up-secret-well)
+* [How power-ups work?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-power-ups-work)
 * [What's new in VD 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
 * [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
@@ -62,6 +63,20 @@ This is a very common problem in every minigame plugin.
 It's **caused by spawn protection** feature in vanilla Minecraft.
 
 To disable this go to **server.properties** and change **spawn-protection** value **to 0**.
+
+***
+
+### How power-ups work?
+Power-ups added in Village Defense **3.3.0** enhances your game a bit.
+
+**There are few types of them right now:**
+* Map clean power-up (cleans map from all zombies that are spawned, not every zombie from the pool)
+* Double damage power-up (Every player gets Strength I potion for 15 seconds by default)
+* Healing power-up (Every player gets Regeneration I for 10 seconds by default)
+* Golem raid power-up (3 golems are spawned in the village by default)
+* One shot one kill power-up (Every zombie can be killed for one hit (Strength 255) for 15 seconds by default)
+
+Every option and messages from these power-ups are configurable. Drop chance, time of power-up, disabling/enabling specific power-ups are configurable via **config.yml**. Messages are configurable via **language.yml**.
 
 ***
 
