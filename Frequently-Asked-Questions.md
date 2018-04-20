@@ -14,6 +14,7 @@
 ### How to set up the shop?
 If you follow [this tutorial](https://github.com/Plajer/Village_Defense/wiki/setup) you will setup it properly.
 
+You **may** want use Secret well too in your map, see how use it below.
 ***
 
 ### Can I set up secret well?
