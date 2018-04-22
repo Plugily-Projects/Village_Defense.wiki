@@ -14,6 +14,8 @@ In this section, you can download some additional maps for your server.
 ![](https://i.imgur.com/yIJA5Ad.png)
 
 ## Village
+
+### WARNING: This maps contains some bugs and it's 1.12 only (used 1.12 blocks). Warn will be removed after posting fixed version.
 **Download link:** http://www.mediafire.com/file/poyxpykscbv4v8a/Village.zip
 
 **Screenshots:**
