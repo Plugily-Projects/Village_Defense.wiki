@@ -7,7 +7,7 @@
 
 ### **Support**
 * [Setup](https://github.com/Plajer/Village_Defense/wiki/setup)
-* [FAQ](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions)
+* [FAQ - Problems & tips](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions)
 * [Plugin files explained](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained)
 
 ### **Developement space**
