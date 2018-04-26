@@ -14,8 +14,8 @@
 * [VillageGameStartEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamestartevent)
 * [VillageGameStopEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagegamestopevent)
 * VillagePlayerChooseKitEvent
-* VillageWaveEndEvent
-* VillageWaveStartEvent
+* [VillageWaveEndEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagewaveendevent)
+* [VillageWaveStartEvent](https://github.com/Plajer/Village_Defense/wiki/API#villagewavestartevent)
 
 
 ***
@@ -88,7 +88,7 @@ The event is called when a game is stopped.
 **Example:**
 ```java
     @EventHandler
-    public void onGamestop(VillageGameStopEvent e){
+    public void onGameStop(VillageGameStopEvent e){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("You've lost the game! Maybe play again?");
         }
@@ -97,6 +97,46 @@ The event is called when a game is stopped.
 
 > **event#getArena()** - returns existing arena that is stopped
 
+***
+
+### **VillageWaveEndEvent**
+
+The event is called when wave is finished (all zombies are killed).
+
+**Example:**
+```java
+    @EventHandler
+    public void onWaveEnd(VillageWaveEndEvent e){
+        for(Player p : e.getArena().getPlayers()){
+            p.sendMessage("Wave has ended! You recived free diamond!");
+            p.getInventory().addItem(new ItemStack(Material.DIAMOND, 1);
+        }
+    }
+```
+
+> **event#getArena()** - returns event arena
+
+> **event#getWaveNumber()** - returns number of current wave
+
+***
+
+### **VillageWaveStartEvent**
+
+The event is called when wave starts.
+
+**Example:**
+```java
+    @EventHandler
+    public void onWaveStart(VillageWaveStartEvent e){
+        for(Player p : e.getArena().getPlayers()){
+            p.sendMessage("Wave has started! Good luck.");
+        }
+    }
+```
+
+> **event#getArena()** - returns event arena
+
+> **event#getWaveNumber()** - returns number of current wave
 
 # Stats storage
 
