@@ -13,3 +13,9 @@
 ### **Developement space**
 * [Developer API](https://github.com/Plajer/Village_Defense/wiki/API)
 * [Java Docs](https://plajer.github.io/Village_Defense/)
+
+***
+
+### Custom Kits addon
+* Commands and Permissions (soon)
+* FAQ and Setup (soon)
