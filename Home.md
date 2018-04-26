@@ -1,3 +1,4 @@
+
 <p align="right"><b>Use sidebar to move around wiki -></b></p>
 
 ![](https://cdn.discordapp.com/attachments/212559718118457345/419467273200336896/unknown.png)
@@ -8,3 +9,7 @@
 * [Simple arena setup](https://github.com/Plajer/Village_Defense/wiki/setup "How to setup arena for Village Defense 3") - Video about creating Village Defense arena
 * [Maps](https://github.com/Plajer/Village_Defense/wiki/Village-Defense-maps "Maps for Village Defense 3") - Download free game maps here!
 * [Developers API](https://github.com/Plajer/Village_Defense/wiki/API "Official developer API for Village Defense 3") - Some stuff for developers
+
+### Custom Kits addon content [![](https://img.shields.io/badge/more-info-blue.svg)](https://github.com/Plajer/Village_Defense-Custom_Kits/) [![](https://img.shields.io/badge/buy%20it-here-yellow.svg)](https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/)
+* Commands and Permissions (soon)
+* FAQ (soon)
