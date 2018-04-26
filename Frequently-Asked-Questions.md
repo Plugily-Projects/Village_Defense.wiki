@@ -70,6 +70,8 @@ To disable this go to **server.properties** and change **spawn-protection** valu
 ### How power-ups work?
 Power-ups added in Village Defense **3.3.0** enhances your game a bit.
 
+**Requires [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays) to work!**
+
 **There are few types of them right now:**
 * Map clean power-up (cleans map from all zombies that are spawned, not every zombie from the pool)
 * Double damage power-up (Every player gets Strength I potion for 15 seconds by default)
