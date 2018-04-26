@@ -36,7 +36,7 @@ For customizing custom permissions check out [this section](https://github.com/P
 
 **Part of config.yml**
 
-![](https://i.imgur.com/nXzn2FF.png)
+![](https://i.imgur.com/b4GNABA.png)
 
 ***
 
@@ -45,7 +45,7 @@ Here you can set up MySQL plugin configuration.
 You need to enable MySQL first in **config.yml**. Set **DatabaseActivated** option to **true**.
 
 **This is mysql.yml file with explanations of individual options.**
-![](https://i.imgur.com/kH0ZMRZ.png)
+![](https://i.imgur.com/m31nvuz.png)
 
 ## Additional content
 
@@ -58,7 +58,7 @@ However, you can use localization support which was implemented in VD 3.
 
 To change locale of plugin go to **config.yml** and modify **locale** value.
 
-![](https://i.imgur.com/9ynpZAY.png)
+![](https://i.imgur.com/2WzWzqU.png)
 
 **Valid localizations:**
 * default (English)
