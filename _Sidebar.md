@@ -18,4 +18,4 @@
 
 ### Custom Kits addon
 * Commands and Permissions (soon)
-* FAQ and Setup (soon)
+* [FAQ and Setup](https://github.com/Plajer/Village_Defense/wiki/Custom-Kits-FAQ) (soon)
