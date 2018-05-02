@@ -36,7 +36,7 @@ The event is called when a player is trying to join an arena.
 
 > **event#getPlayer()** - returns player involved in this event
 
-> **event#getTargetArena()** - returns existing arena where player is attempting to join
+> **event#getArena()** - returns existing arena where player is attempting to join
 
 
 ***
