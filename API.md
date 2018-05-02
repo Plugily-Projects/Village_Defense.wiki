@@ -28,7 +28,7 @@ The event is called when a player is trying to join an arena.
 ```java
     @EventHandler
     public void onGameJoin(VillageGameJoinAttemptEvent e){
-        e.getPlayer().sendMessage("You have joined " + e.getTargetArena().getID());
+        e.getPlayer().sendMessage("You have joined " + e.getArena().getID());
         e.setCancelled(true);
         e.getPlayer().sendMessage("Or maybe not? :D");
     }
