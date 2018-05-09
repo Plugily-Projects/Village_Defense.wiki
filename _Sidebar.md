@@ -12,7 +12,7 @@
 
 ### **Developement space**
 * [Developer API](https://github.com/Plajer/Village_Defense/wiki/API)
-* [Java Docs](https://plajer.github.io/Village_Defense/)
+* [Java Docs](https://plajers-lair.github.io/Village_Defense/)
 
 ***
 
