@@ -1,7 +1,7 @@
 # Village Defense 3 Addons
 ## Table of contents
-* [Bungee signs addon](https://github.com/Plajer/Village_Defense/wiki/Addons#bungee-signs-not-official)
-* [Custom kits addon](https://github.com/Plajer/Village_Defense/wiki/Addons#custom-kits-addon)
+* [Bungee signs addon](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons#bungee-signs-not-official)
+* [Custom kits addon](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons#custom-kits-addon)
 
 
 ## Bungee Signs (not official)
