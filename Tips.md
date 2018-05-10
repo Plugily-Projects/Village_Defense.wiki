@@ -5,8 +5,8 @@ These tips **should be EULA friendly, but may not**!
 **Let's start taking profit from our server!**
 
 ## Table of contents
-* [Buyable kits for coins](https://github.com/Plajer/Village_Defense/wiki/Tips#buyable-kits-for-coins)
-* [Global server boosters](https://github.com/Plajer/Village_Defense/wiki/Tips#global-server-boosters)
+* [Buyable kits for coins](https://github.com/Plajer-Lair/Village_Defense/wiki/Tips#buyable-kits-for-coins)
+* [Global server boosters](https://github.com/Plajer-Lair/Village_Defense/wiki/Tips#global-server-boosters)
 
 ***
 
