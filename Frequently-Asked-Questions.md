@@ -1,18 +1,18 @@
 # Frequently Asked Questions
 
 ## Table of contents
-* [How to setup the shop?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-to-set-up-the-shop)
-* [What versions do support Village Defense 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
-* [Players can't join through signs](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
-* [language.yml file is empty!](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#languageyml-file-is-empty)
-* [Can I set up secret well?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#can-i-set-up-secret-well)
-* [How power-ups work?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-power-ups-work)
-* [What's new in VD 3?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
-* [Can I donate you?](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
+* [How to setup the shop?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-to-set-up-the-shop)
+* [What versions do support Village Defense 3?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
+* [Players can't join through signs](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
+* [language.yml file is empty!](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#languageyml-file-is-empty)
+* [Can I set up secret well?](https://github.com/Plaje-Lairr/Village_Defense/wiki/Frequently-Asked-Questions#can-i-set-up-secret-well)
+* [How power-ups work?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-power-ups-work)
+* [What's new in VD 3?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
+* [Can I donate you?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
 
 ### How to set up the shop?
-If you follow [this tutorial](https://github.com/Plajer/Village_Defense/wiki/setup) you will setup it properly.
+If you follow [this tutorial](https://github.com/Plajer-Lair/Village_Defense/wiki/setup) you will setup it properly.
 
 You **may** want use Secret well too in your map, see how use it below.
 ***
