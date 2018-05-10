@@ -2,14 +2,14 @@
 
 ## Table of contents
 **Basic files**
-* [arenas.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#arenasyml)
-* [bungee.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#bungeeyml)
-* [config.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#configyml)
-* [mysql.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#mysqlyml)
+* [arenas.yml](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained#arenasyml)
+* [bungee.yml](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained#bungeeyml)
+* [config.yml](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained#configyml)
+* [mysql.yml](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained#mysqlyml)
 
 **Additional content**
-* [Language and l10n (locale)](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#language-and-locales)
-* [Stats storage types](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#stats-storage-types)
+* [Language and l10n (locale)](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained#language-and-locales)
+* [Stats storage types](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained#stats-storage-types)
 
 ***
 
@@ -70,4 +70,4 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 ### Stats storage types
 **Current stats storage types for player statistics:**
 * Flat file (.yml) - enabled by default
-* MySQL (database) - can be enabled in config.yml (see [mysql.yml](https://github.com/Plajer/Village_Defense/wiki/Plugin-files-explained#mysqlyml))
+* MySQL (database) - can be enabled in config.yml (see [mysql.yml](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained#mysqlyml))
