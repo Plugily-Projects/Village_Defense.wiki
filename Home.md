@@ -5,11 +5,11 @@
 ## Village Defense 3 official wiki!
 
 ### Main content
-* [FAQ](https://github.com/Plajer/Village_Defense/wiki/Frequently-Asked-Questions "Frequently Asked Questions") - Frequent problems and tips for plugin
-* [Simple arena setup](https://github.com/Plajer/Village_Defense/wiki/setup "How to setup arena for Village Defense 3") - Video about creating Village Defense arena
-* [Maps](https://github.com/Plajer/Village_Defense/wiki/Village-Defense-maps "Maps for Village Defense 3") - Download free game maps here!
-* [Developers API](https://github.com/Plajer/Village_Defense/wiki/API "Official developer API for Village Defense 3") - Some stuff for developers
+* [FAQ](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions "Frequently Asked Questions") - Frequent problems and tips for plugin
+* [Simple arena setup](https://github.com/Plajer-Lair/Village_Defense/wiki/setup "How to setup arena for Village Defense 3") - Video about creating Village Defense arena
+* [Maps](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps "Maps for Village Defense 3") - Download free game maps here!
+* [Developers API](https://github.com/Plajer-Lair/Village_Defense/wiki/API "Official developer API for Village Defense 3") - Some stuff for developers
 
-### Custom Kits addon content [![](https://img.shields.io/badge/more-info-blue.svg)](https://github.com/Plajer/Village_Defense-Custom_Kits/) [![](https://img.shields.io/badge/buy%20it-here-yellow.svg)](https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/)
-* [Commands and Permissions](https://github.com/Plajer/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions)
-* [FAQ & Setup](https://github.com/Plajer/Village_Defense/wiki/Custom-Kits-FAQ) (soon)
+### Custom Kits addon content [![](https://img.shields.io/badge/more-info-blue.svg)](https://github.com/Plajer-Lair/Village_Defense-Custom_Kits/) [![](https://img.shields.io/badge/buy%20it-here-yellow.svg)](https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/)
+* [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions)
+* [FAQ & Setup](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-FAQ) (soon)
