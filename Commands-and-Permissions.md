@@ -1,9 +1,9 @@
 # Commands and Permissions
 
 ## Table of contents
-* [Commands & Permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#commands-and-permissions)
-* [Basic permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#basic-permissions)
-* [Custom permissions](https://github.com/Plajer/Village_Defense/wiki/Commands-and-Permissions#custom-permissions)
+* [Commands & Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#commands-and-permissions)
+* [Basic permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#basic-permissions)
+* [Custom permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#custom-permissions)
 
 ***
 
