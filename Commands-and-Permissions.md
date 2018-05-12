@@ -4,6 +4,7 @@
 * [Commands & Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#commands-and-permissions)
 * [Basic permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#basic-permissions)
 * [Custom permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#custom-permissions)
+* [Kits permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#kits-permissions)
 
 ***
 
@@ -82,3 +83,13 @@ CustomPermissions:
 
 ### 💡 Permissions can be combined!
 Giving player permission **player.booster** and **vip.booster** will receive 110% more orbs on the pickup!
+
+## Kits permissions
+Every kit has its own permission node to access it. Even if it's level kit, you can still unlock it getting its permission.
+
+**Examples:**
+* Archer kit permission - **villagedefense.kit.archer**
+* Tornado kit permission - **villagedefense.kit.tornado**
+* Heavy Tank kit permission - **villagedefense.kit.heavytank**
+
+**Premium kits** also unlocks with Vip/Mvp or Elite permissions and **leveled kits** are unlocked too when certain level is reached.
