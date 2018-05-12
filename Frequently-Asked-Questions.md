@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 
 ## Table of contents
+* **[Limitation of liability disclaimer](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#limitation-of-liability-disclaimer)**
 * [How to setup the shop?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-to-set-up-the-shop)
 * [What versions do support Village Defense 3?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * [Players can't join through signs](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
@@ -9,6 +10,17 @@
 * [How power-ups work?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-power-ups-work)
 * [What's new in VD 3?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#whats-new-in-vd-3)
 * [Can I donate you?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
+***
+
+### **Limitation of liability disclaimer**
+**Village Defense 3** plugin **SHOULD BE RUN** on a separate map when using it on multi-mode servers like Factions, Survival, SkyBlock etc.
+
+**What Village Defense 3 modifies in world?**
+* Blocks mob spawning other than Village Defense ones
+* Cleans hoppers inventories
+
+**Using Village Defense you accept GPLv3 license and limitations of liability VD can cause, please become acquainted with following warnings before using Village Defense on production server.**
+
 ***
 
 ### How to set up the shop?
