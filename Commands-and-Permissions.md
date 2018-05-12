@@ -10,11 +10,12 @@
 ## Commands and permissions
 `[required argument]    (optional argument)`
 ### 🔵 Player commands
-| Command          | Permission                                                     | Description                                                 |
-|------------------|----------------------------------------------------------------|-------------------------------------------------------------|
-| /vd join [arena] | villagedefense.join.%arena% villagedefense.join.* (all arenas) | Joins specified arena                                       |
-| /vd stats (online player)        | none                                                           | Shows your stats                                            |
-| /vd leave        | none                                                           | Quits current game. You can disable game quit in config.yml |
+| Command                   | Permission                                                     | Description                                                 |
+|---------------------------|----------------------------------------------------------------|-------------------------------------------------------------|
+| /vd join [arena]          | villagedefense.join.%arena% villagedefense.join.* (all arenas) | Joins specified arena                                       |
+| /vd stats (online player) | none                                                           | Shows your stats                                            |
+| /vd leave                 | none                                                           | Quits current game. You can disable game quit in config.yml |
+| /vd top [statistic]       | none                                                           | Shows top 10 users from requested statistic                 |
 
 ### 🔴 Admin commands
 **You can use `villagedefense.admin.*` permission to give all admin commands permission**
