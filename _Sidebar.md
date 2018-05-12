@@ -4,6 +4,7 @@
 * [Free maps](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps)
 * [Plugin addons](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons)
 * [Server tips](https://github.com/Plajer-Lair/Village_Defense/wiki/Tips)
+* [PAPI Placeholders](https://github.com/Plajer-Lair/Village_Defense/wiki/Placeholders)
 
 ### **Support**
 * [Setup tutorial](https://github.com/Plajer-Lair/Village_Defense/wiki/setup)
