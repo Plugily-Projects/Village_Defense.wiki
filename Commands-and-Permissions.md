@@ -82,6 +82,9 @@ CustomPermissions:
 
 **staff-booster** - 1000% more orbs
 
+### ❗️ Avoid low percent values
+Remember that 10% more orbs are actually nothing because it's 5~8 orbs + **only 10% of this value more** so you won't see any significant increase, use higher values too see the difference
+
 ### 💡 Permissions can be combined!
 Giving player permission **player.booster** and **vip.booster** will receive 110% more orbs on the pickup!
 
