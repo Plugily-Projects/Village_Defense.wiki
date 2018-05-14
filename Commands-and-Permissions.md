@@ -66,7 +66,7 @@ Basic-Permissions:
 Custom permissions are used for giving your players more orbs in game.
 Nothing more, nothing less.
 
-**WARNING:** Creating permissions using dots (.) WILL cause weird behaviour, do not use them.
+❗️ **WARNING:** Creating permissions using dots (.) WILL cause weird behaviour, do not use them.
 
 Custom permissions can be set up in **config.yml**:
 ```yaml
