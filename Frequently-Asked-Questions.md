@@ -12,7 +12,7 @@
 * [Can I donate you?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-can-i-donate-you)
 ***
 
-### **Limitation of liability disclaimer**
+### ❗️ **Limitation of liability disclaimer**
 **Village Defense 3** plugin **SHOULD BE RUN** on a separate map when using it on multi-mode servers like Factions, Survival, SkyBlock etc.
 
 **What Village Defense 3 modifies in world?**
