@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ## Table of contents
-* **[❗️ Limitation of liability disclaimer](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#-limitation-of-liability-disclaimer)**
+* **[❗️ Limitation of liability disclaimer](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#%EF%B8%8F-limitation-of-liability-disclaimer)**
 * [How to setup the shop?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#how-to-set-up-the-shop)
 * [What versions do support Village Defense 3?](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * [Players can't join through signs](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
