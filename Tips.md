@@ -1,6 +1,7 @@
 # Useful tips for your server
 This section contains some useful tips to enhance your Village Defense server!
-These tips **should be EULA friendly, but may not**! 
+
+❗️ These tips **should be EULA friendly, but may not**! 
 
 **Let's start taking profit from our server!**
 
