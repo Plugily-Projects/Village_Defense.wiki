@@ -1,7 +1,9 @@
 # Village Defense custom maps
 In this section, you can download some additional maps for your server.
 
-Every map contains Secret Well, Lobby room and configured arena. **The shop is not included with the map!**
+Every map contains Secret Well, Lobby room and configured arena.
+
+❗️ **The shop is not included with the map!**
 
 ## Table of contents
 * [Small Village](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps#small-village)
