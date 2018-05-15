@@ -6,8 +6,6 @@
 * [Custom permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#custom-permissions)
 * [Kits permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions#kits-permissions)
 
-***
-
 ## Commands and permissions
 `[required argument]    (optional argument)`
 ### 🔵 Player commands
