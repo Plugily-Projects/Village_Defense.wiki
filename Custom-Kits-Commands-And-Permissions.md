@@ -8,12 +8,13 @@
 
 **You can use `villagedefense.customkits.*` permission to give all commands permission**
 
-| Command                                              | Permission                                 | Description                                                                                               |
-|------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| /vdck create [kit]                                   | villagedefense.customkits.command.create   | Create new custom kit                                                                                     |
-| /vdck edit [kit]                                     | villagedefense.customkits.command.edit     | Edit already existing custom kit                                                                          |
-| /vdck delete [kit]                                   | villagedefense.customkits.command.delete   | Delete existing custom kit                                                                                |
-| /vdck list                                           | villagedefense.customkits.command.list     | Open inventory will all loaded custom kits                                                                |
-| /vdck reload                                         | villagedefense.customkits.command.reload   | Reload configuration and re-register custom kits to update them                                           |
-| /vdck potiongen [potion type] [duration] [amplifier] | villagedefense.customkts.command.potiongen | Create custom potion effect for kits **(effects will be applied to player not given into his inventory)** |
-| /vdck mobgen [iron_golem/wolf] [amount of mobs]      | villagedefense.customkits.command.mobgen   | Create custom mobs for kits **(they will be spawned at the start/per wave)**                              |
+| Command                                              | Permission                                   | Description                                                                                               |
+|------------------------------------------------------|----------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| /vdck create [kit]                                   | villagedefense.customkits.command.create     | Create new custom kit                                                                                     |
+| /vdck edit [kit]                                     | villagedefense.customkits.command.edit       | Edit already existing custom kit                                                                          |
+| /vdck delete [kit]                                   | villagedefense.customkits.command.delete     | Delete existing custom kit                                                                                |
+| /vdck list                                           | villagedefense.customkits.command.list       | Open inventory will all loaded custom kits                                                                |
+| /vdck reload                                         | villagedefense.customkits.command.reload     | Reload configuration and re-register custom kits to update them                                           |
+| /vdck potiongen [potion type] [duration] [amplifier] | villagedefense.customkts.command.potiongen   | Create custom potion effect for kits **(effects will be applied to player not given into his inventory)** |
+| /vdck mobgen [iron_golem/wolf] [amount of mobs]      | villagedefense.customkits.command.mobgen     | Create custom mobs for kits **(they will be spawned at the start/per wave)**                              |
+| /vdck commandgen [player/console] [command]          | villagedefense.customkits.command.commandgen | Create command for kits **(%player% placeholder supported)**                                              |
