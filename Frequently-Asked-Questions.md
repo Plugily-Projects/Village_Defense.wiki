@@ -15,18 +15,18 @@
 ### ❗️ **Limitation of liability disclaimer**
 **Village Defense 3** plugin **SHOULD BE RUN** on a separate map when using it on multi-mode servers like Factions, Survival, SkyBlock etc.
 
-**What Village Defense 3 modifies in world?**
+**What Village Defense 3 modifies in the world:**
 * Blocks mob spawning other than Village Defense ones
 * Cleans hoppers inventories
 
-**Using Village Defense you accept GPLv3 license and limitations of liability VD can cause, please become acquainted with following warnings before using Village Defense on production server.**
+**Using Village Defense you accept GPLv3 license and limitations of liability VD can cause, please become acquainted with following warnings before using Village Defense on a production server.**
 
 ***
 
 ### How to set up the shop?
 If you follow [this tutorial](https://github.com/Plajer-Lair/Village_Defense/wiki/setup) you will setup it properly.
 
-💡 You **may** want use Secret well too in your map, see how use it below.
+💡 You **may** want use Secret well too in your map, see how to use it below.
 ***
 
 ### Can I set up secret well?
@@ -38,7 +38,7 @@ If players throw there enough rotten flesh they will get an extra heart.
 
 (2x2 hoppers and water above them)
 
-**Number of needed rotten flesh is based on simple algorithm:**
+**Number of needed rotten flesh is based on a simple algorithm:**
 
 **First heart:** 50 rotten flesh needed
 
