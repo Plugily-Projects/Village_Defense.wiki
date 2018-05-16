@@ -19,7 +19,7 @@
 * Blocks mob spawning other than Village Defense ones
 * Cleans hoppers inventories
 
-**Using Village Defense you accept GPLv3 license and limitations of liability VD can cause, please become acquainted with following warnings before using Village Defense on a production server.**
+**Using Village Defense you accept GPLv3 license and limitations of liability that Village Defense can cause, please become acquainted with following warnings before using Village Defense on a production server.**
 
 ***
 
@@ -30,7 +30,7 @@ If you follow [this tutorial](https://github.com/Plajer-Lair/Village_Defense/wik
 ***
 
 ### Can I set up secret well?
-Secret well is needed to throw out rotten flesh there.
+You need to build a secret well to throw out rotten flesh there.
 If players throw there enough rotten flesh they will get an extra heart.
 
 **How it should be created:**
