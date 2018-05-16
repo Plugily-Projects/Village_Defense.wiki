@@ -24,7 +24,7 @@ The file contains all information about created arenas.
 ### bungee.yml
 BungeeCord configuration is there. You must enable bungee support first in **config.yml**. Set **BungeeActivated** to **true** to enable it.
 
-### What is MOTD Manager?
+### 💡 What is MOTD Manager?
 MOTD Manager modifies server's MOTto make it readable by Server Bungeecord systems like [Timo Cloud](https://www.spigotmc.org/resources/timocloud-the-most-efficient-cloud-system.53757/) and [Bungee Signs](https://www.spigotmc.org/resources/bungeesigns.6563/). MOTD is based on game state if that option is enabled.
 
 ***
