@@ -26,7 +26,7 @@
 ### How to set up the shop?
 If you follow [this tutorial](https://github.com/Plajer-Lair/Village_Defense/wiki/setup) you will setup it properly.
 
-You **may** want use Secret well too in your map, see how use it below.
+💡 You **may** want use Secret well too in your map, see how use it below.
 ***
 
 ### Can I set up secret well?
@@ -49,7 +49,7 @@ If players throw there enough rotten flesh they will get an extra heart.
 ### language.yml file is empty
 This problem is caused mainly when you try to delete this file before you restart the server.
 
-#### Always delete VD 3 files when the server is stopped. It's recommended too to edit them manually when the server is stopped.
+❗️ #### Always delete VD 3 files when the server is stopped. It's recommended too to edit them manually when the server is stopped.
 
 
 ***
