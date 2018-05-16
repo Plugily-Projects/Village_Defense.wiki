@@ -6,7 +6,7 @@
 ## Commands and Permissions
 `[required argument] (optional argument)`
 
-**You can use `villagedefense.customkits.*` permission to give all commands permission**
+💡 **You can use `villagedefense.customkits.*` permission to give all commands permission**
 
 | Command                                              | Permission                                   | Description                                                                                               |
 |------------------------------------------------------|----------------------------------------------|-----------------------------------------------------------------------------------------------------------|
