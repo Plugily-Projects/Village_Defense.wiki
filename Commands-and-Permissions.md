@@ -17,7 +17,7 @@
 | /vd top [statistic]       | none                                                           | Shows top 10 users from requested statistic                 |
 
 ### 🔴 Admin commands
-**You can use `villagedefense.admin.*` permission to give all admin commands permission**
+💡 **You can use `villagedefense.admin.*` permission to give all admin commands permission**
 
 | Command                            | Permission                                                                                                                                | Description                                                                 | Vaild executors                                  |
 |------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------|
@@ -94,4 +94,4 @@ Every kit has its own permission node to access it. Even if it's level kit, you 
 * Tornado kit permission - **villagedefense.kit.tornado**
 * Heavy Tank kit permission - **villagedefense.kit.heavytank**
 
-**Premium kits** also unlocks with Vip/Mvp or Elite permissions and **leveled kits** are unlocked too when certain level is reached.
+💡 **Premium kits** also unlocks with Vip/Mvp or Elite permissions and **leveled kits** are unlocked too when certain level is reached.
