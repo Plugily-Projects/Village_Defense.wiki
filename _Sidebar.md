@@ -1,5 +1,6 @@
-## [Home](https://github.com/Plajer-Lair/Village_Defense/wiki)
+![](https://cdn.discordapp.com/attachments/212559718118457345/419467273200336896/unknown.png)
 ### **General**
+* [Home](https://github.com/Plajer-Lair/Village_Defense/wiki)
 * [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions)
 * [Free maps](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps)
 * [Plugin addons](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons)
