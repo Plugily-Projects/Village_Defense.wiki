@@ -8,7 +8,7 @@
 | Frequent problems and tips                                                                                   | How to create arena tutorial                                                    | Download free game maps                                                               | Some stuff for developers                                                 |
 
 ### Basic icons **YOU NEED** to know:
-* 💡 - Light bulb icon represents the useful information you may want to read
+* 💡 - Lightbulb icon represents the useful information you may want to read
 * ❗️ - Exclamation mark icon represents the warning notice, they may contain information about difficulties topic can cause
 
 ### Custom Kits addon content [![](https://img.shields.io/badge/more-info-blue.svg)](https://github.com/Plajer-Lair/Village_Defense-Custom_Kits/) [![](https://img.shields.io/badge/buy%20it-here-yellow.svg)](https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/)
