@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/212559718118457345/419467273200336896/unknown.png)
+![](https://i.imgur.com/BGzirpT.png)
 ## Village Defense 3 official wiki!
 
 | FAQ - Questions and problems                                                                                 | Simple arena setup                                                              | Maps                                                                                  | Developers API                                                            |
