@@ -13,4 +13,4 @@
 
 ### Custom Kits addon content [![](https://img.shields.io/badge/more-info-blue.svg)](https://github.com/Plajer-Lair/Village_Defense-Custom_Kits/) [![](https://img.shields.io/badge/buy%20it-here-yellow.svg)](https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/)
 * [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions)
-* [FAQ & Setup](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-FAQ) (soon)
+* [FAQ & Setup](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-FAQ)
