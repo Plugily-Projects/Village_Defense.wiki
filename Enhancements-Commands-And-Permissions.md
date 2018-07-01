@@ -1,4 +1,4 @@
-# Custom Kits Commands and Permissions
+# Enhancements Commands and Permissions
 
 ## Table of contents
 * [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions#commands-and-permissions)
