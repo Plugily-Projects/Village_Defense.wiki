@@ -1,7 +1,8 @@
 # Enhancements Commands and Permissions
 
 ## Table of contents
-* [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions#commands-and-permissions)
+* [Commands and Permissions - Custom kits](https://github.com/Plajer-Lair/Village_Defense/wiki/Enhancements-Commands-And-Permissions#commands-and-permissions---custom-kits-module)
+* [Commands and Permissions - Achievements](https://github.com/Plajer-Lair/Village_Defense/wiki/Enhancements-Commands-And-Permissions#commands-and-permissions---achievements-module)
 
 ## Commands and Permissions - custom kits module
 `[required argument] (optional argument)`
@@ -18,3 +19,11 @@
 | /vdck potiongen [potion type] [duration] [amplifier] | villagedefense.customkts.command.potiongen   | Create custom potion effect for kits **(effects will be applied to player not given into his inventory)** |
 | /vdck mobgen [iron_golem/wolf] [amount of mobs]      | villagedefense.customkits.command.mobgen     | Create custom mobs for kits **(they will be spawned at the start/per wave)**                              |
 | /vdck commandgen [player/console] [command]          | villagedefense.customkits.command.commandgen | Create command for kits **(%player% placeholder supported)**                                              |
+
+## Commands and Permissions - custom kits module
+`[required argument] (optional argument)`
+
+| Command       | Permission                                 | Description                         |
+|---------------|--------------------------------------------|-------------------------------------|
+| /vdach list   | none                                       | Shows list of unlocked achievements |
+| /vdach reload | villagedefense.achievements.command.reload | Reloads achievements configuration  |
