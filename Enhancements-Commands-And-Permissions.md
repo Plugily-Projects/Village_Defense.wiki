@@ -21,7 +21,6 @@
 | /vdck commandgen [player/console] [command]          | villagedefense.customkits.command.commandgen | Create command for kits **(%player% placeholder supported)**                                              |
 
 ## Commands and Permissions - achievements module
-`[required argument] (optional argument)`
 
 | Command       | Permission                                 | Description                         |
 |---------------|--------------------------------------------|-------------------------------------|
