@@ -9,13 +9,18 @@
 ❗️ **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
 # Events
-* [VillageGameJoinAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable)
-* [VillageGameLeaveAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegameleaveattemptevent)
-* [VillageGameStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestartevent)
-* [VillageGameStopEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestopevent)
-* VillagePlayerChooseKitEvent
-* [VillageWaveEndEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewaveendevent)
-* [VillageWaveStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewavestartevent)
+`Event name [since]`
+* [VillageGameJoinAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable) [3.0.0]
+* [VillageGameLeaveAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegameleaveattemptevent) [3.0.0]
+* [VillageGameStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestartevent) [3.0.0]
+* [VillageGameStopEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestopevent) [3.0.0]
+* VillagePlayerChooseKitEvent [2.0.0]
+* [VillageWaveEndEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewaveendevent) [3.0.0]
+* [VillageWaveStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewavestartevent) [3.0.0]
+* VillageGameStateChangeEvent [3.8.0]
+* VillagePlayerStatisticChangeEvent [3.8.0]
+* VillageGolemUpgradeEvent [3.8.0]
+* VillagePowerupPickEvent [3.8.0]
 
 
 ***
@@ -163,8 +168,10 @@ Very easy, right?
 
 
 ### **Available statistic types**
+❗️ **Orbs statistic is temporary and shouldn't be used for out game usages**
 | Statistic name (enum) | Statistic identifier (string) (for advanced things) | Type |
 |-----------------------|-----------------------------------------------------|------|
+| ORBS                  | orbs                                                | int  |
 | KILLS                 | kills                                               | int  |
 | DEATHS                | deaths                                              | int  |
 | GAMES_PLAYED          | gamesplayed                                         | int  |
