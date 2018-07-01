@@ -20,7 +20,7 @@
 | /vdck mobgen [iron_golem/wolf] [amount of mobs]      | villagedefense.customkits.command.mobgen     | Create custom mobs for kits **(they will be spawned at the start/per wave)**                              |
 | /vdck commandgen [player/console] [command]          | villagedefense.customkits.command.commandgen | Create command for kits **(%player% placeholder supported)**                                              |
 
-## Commands and Permissions - custom kits module
+## Commands and Permissions - achievements module
 `[required argument] (optional argument)`
 
 | Command       | Permission                                 | Description                         |
