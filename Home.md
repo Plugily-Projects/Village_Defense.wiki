@@ -11,6 +11,6 @@
 * 💡 - Lightbulb icon represents the useful information you may want to read
 * ❗️ - Exclamation mark icon represents the warning notice, they may contain information about difficulties topic can cause
 
-### Custom Kits addon content [![](https://img.shields.io/badge/more-info-blue.svg)](https://github.com/Plajer-Lair/Village_Defense-Custom_Kits/) [![](https://img.shields.io/badge/buy%20it-here-yellow.svg)](https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/)
-* [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions)
-* [FAQ & Setup](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-FAQ)
+### Enhancements addon content [![](https://img.shields.io/badge/more-info-blue.svg)](https://github.com/Plajer-Lair/Village_Defense-Enhancements/) [![](https://img.shields.io/badge/buy%20it-here-yellow.svg)](https://www.spigotmc.org/resources/55010/)
+* [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Enhancements-Commands-And-Permissions)
+* [FAQ & Setup](https://github.com/Plajer-Lair/Village_Defense/wiki/Enhancements-FAQ)
