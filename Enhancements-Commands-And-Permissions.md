@@ -3,7 +3,7 @@
 ## Table of contents
 * [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions#commands-and-permissions)
 
-## Commands and Permissions
+## Commands and Permissions - custom kits module
 `[required argument] (optional argument)`
 
 💡 **You can use `villagedefense.customkits.*` permission to give all commands permission**
