@@ -169,9 +169,9 @@ Very easy, right?
 
 ### **Available statistic types**
 ❗️ **Orbs statistic is temporary and shouldn't be used for out game usages**
-
 | Statistic name (enum) | Statistic identifier (string) (for advanced things) | Type |
 |-----------------------|-----------------------------------------------------|------|
+| ORBS                  | orbs                                                | int  |
 | KILLS                 | kills                                               | int  |
 | DEATHS                | deaths                                              | int  |
 | GAMES_PLAYED          | gamesplayed                                         | int  |
