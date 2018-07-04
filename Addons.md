@@ -1,7 +1,7 @@
 # Village Defense 3 Addons
 ## Table of contents
 * [Bungee signs addon](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons#bungee-signs-not-official)
-* [Custom kits addon](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons#custom-kits-addon)
+* [VD Enhancements addon](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons#enhancements-addon)
 
 
 ## Bungee Signs (not official)
@@ -16,11 +16,11 @@ Just put it on lobby server and configure it!
 
 ❗️ ***Addon is not made by VD3 staff and bugs/features should be reported to plugin's author!***
 
-## Custom kits addon
-![](https://i.imgur.com/J4GTkJA.png)
+## Enhancements addon
+![](https://i.imgur.com/cfEvh40.png)
 
-This addon extends Village Defense features allowing you to implement your own custom kits.
+This addon extends Village Defense features allowing you to implement your own custom kits and achievements.
 
 ❗️ **This addon is premium!**
 
-**Download:** https://www.spigotmc.org/resources/village-defense-custom-kits-1-8-8-1-12.55010/
+**Download:** https://www.spigotmc.org/resources/55010/
