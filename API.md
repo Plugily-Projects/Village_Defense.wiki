@@ -17,8 +17,8 @@
 * VillagePlayerChooseKitEvent [2.0.0]
 * [VillageWaveEndEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewaveendevent) [3.0.0]
 * [VillageWaveStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewavestartevent) [3.0.0]
-* VillageGameStateChangeEvent [3.8.0]
-* VillagePlayerStatisticChangeEvent [3.8.0]
+* [VillageGameStateChangeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestatechangeevent) [3.8.0]
+* [VillagePlayerStatisticChangeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villageplayerstatisticchangeevent) [3.8.0]
 * VillageGolemUpgradeEvent [3.8.0]
 * VillagePowerupPickEvent [3.8.0]
 
@@ -32,7 +32,7 @@ The event is called when a player is trying to join an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameJoin(VillageGameJoinAttemptEvent e){
+    public void onGameJoin(VillageGameJoinAttemptEvent event){
         e.getPlayer().sendMessage("You have joined " + e.getArena().getID());
         e.setCancelled(true);
         e.getPlayer().sendMessage("Or maybe not? :D");
@@ -54,7 +54,7 @@ The event is called when arena starts.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStart(VillageGameStartEvent e){
+    public void onGameStart(VillageGameStartEvent event){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Game has started!");
         }
@@ -73,7 +73,7 @@ The event is called when a player is trying to leave an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameQuit(VillageGameLeaveAttemptEvent e){
+    public void onGameQuit(VillageGameLeaveAttemptEvent event){
         e.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
     }
 ```
@@ -93,7 +93,7 @@ The event is called when a game is stopped.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStop(VillageGameStopEvent e){
+    public void onGameStop(VillageGameStopEvent event){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("You've lost the game! Maybe play again?");
         }
@@ -111,7 +111,7 @@ The event is called when wave is finished (all zombies are killed).
 **Example:**
 ```java
     @EventHandler
-    public void onWaveEnd(VillageWaveEndEvent e){
+    public void onWaveEnd(VillageWaveEndEvent event){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Wave has ended! You recived free diamond!");
             p.getInventory().addItem(new ItemStack(Material.DIAMOND, 1);
@@ -132,7 +132,7 @@ The event is called when wave starts.
 **Example:**
 ```java
     @EventHandler
-    public void onWaveStart(VillageWaveStartEvent e){
+    public void onWaveStart(VillageWaveStartEvent event){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Wave has started! Good luck.");
         }
@@ -142,6 +142,49 @@ The event is called when wave starts.
 > **event#getArena()** - returns event arena
 
 > **event#getWaveNumber()** - returns number of current wave
+
+***
+
+### **VillageGameStateChangeEvent**
+
+The event is called when arena game state changes.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGameStateChange(VillageGameStateChangeEvent event){
+        String state = e.getArenaState().getFormattedName();
+        for(Player p : e.getArena().getPlayers()){
+            p.sendMessage("Arena state changed to " + state);
+        }
+    }
+```
+
+> **event#getArena()** - returns event arena
+
+> **event#getArenaState()** - returns current arena state
+
+***
+
+### **VillagePlayerStatisticChangeEvent**
+
+The event is called when player receive new statistic.
+
+**Example:**
+```java
+    @EventHandler
+    public void onStatChange(VillagePlayerStatisticChangeEvent event){
+        StatisticType stat = e.getStatisticType();
+        int statNumber = e.getNumber();
+        e.getPlayer().sendMessage("Your statistic " + stat.getName() + " has changed to " + statNumber);
+    }
+```
+
+> **event#getArena()** - returns arena player is playing (player is always in arena when this event is called)
+
+> **event#getStatisticType()** - returns statistic of StatsStorage.StatisticType enum
+
+> **event#getNumber()** - returns current value of statistic
 
 # Stats storage
 
