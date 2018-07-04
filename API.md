@@ -44,6 +44,8 @@ The event is called when a player is trying to join an arena.
 
 > **event#getArena()** - returns existing arena where player is attempting to join
 
+❗️ **A message from language file is displayed to the player when join attempt is cancelled** (see In-Game.Join-Cancelled-Via-API in language.yml)
+
 
 ***
 
