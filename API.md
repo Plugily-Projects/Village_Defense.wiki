@@ -15,7 +15,7 @@
 * [VillageGameLeaveAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegameleaveattemptevent) [3.0.0]
 * [VillageGameStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestartevent) [3.0.0]
 * [VillageGameStopEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestopevent) [3.0.0]
-* VillagePlayerChooseKitEvent [2.0.0]
+* [VillagePlayerChooseKitEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villageplayerchoosekitevent-cancellable) [2.0.0] [Cancellable]
 * [VillageWaveEndEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewaveendevent) [3.0.0]
 * [VillageWaveStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewavestartevent) [3.0.0]
 * [VillageGameStateChangeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestatechangeevent) [3.8.0]
@@ -43,6 +43,8 @@ The event is called when a player is trying to join an arena.
 > **event#getPlayer()** - returns player involved in this event
 
 > **event#getArena()** - returns existing arena where player is attempting to join
+
+> **event#isCancelled()** - returns true if event is cancelled
 
 ❗️ **A message from language file is sent to the player when attempt is cancelled** (see In-Game.Join-Cancelled-Via-API in language.yml)
 
@@ -106,6 +108,35 @@ The event is called when a game is stopped.
 > **event#getArena()** - returns existing arena that is stopped
 
 ***
+
+### **VillagePlayerChooseKitEvent** (**Cancellable**)
+
+The event is called when the player chose kit in game.
+
+**Example:**
+```java
+    @EventHandler
+    public void onKitChoose(VillagePlayerChooseKitEvent event){
+        Kit kit = e.getKit();
+        if(kit.getName().contains("knight")){
+            e.getPlayer().sendMessage("Knight kits aren't for you mate! Use archer kit instead!");
+            e.setCancelled(true);
+        }
+    }
+```
+
+> **event#getArena()** - returns arena player is playing (player is always in arena when this event is called)
+
+> **event#getPlayer()** - returns event player
+
+> **event#getKit()** - returns selected kit
+
+> **event#isCancelled()** - returns true if event is cancelled
+
+❗️ **Cancelling the event doesn't really influence the in-game kit chooser, this should be used for external add-ons**
+
+***
+
 
 ### **VillageWaveEndEvent**
 
@@ -182,6 +213,7 @@ The event is called when player receive new statistic.
         e.getPlayer().sendMessage("Your statistic " + stat.getName() + " has changed to " + statNumber);
     }
 ```
+> **event#getPlayer()** - returns player involved in this event
 
 > **event#getArena()** - returns arena player is playing (player is always in arena when this event is called)
 
