@@ -215,7 +215,7 @@ Very easy, right?
 
 | Statistic name (enum) | Statistic identifier (string) (for advanced things) | Type |
 |-----------------------|-----------------------------------------------------|------|
-| ORBS (❗️ non-persistent)| orbs                                                | int  |
+| ORBS **(❗️non-persistent)**| orbs                                                | int  |
 | KILLS                  | kills                                               | int  |
 | DEATHS                 | deaths                                              | int  |
 | GAMES_PLAYED           | gamesplayed                                         | int  |
