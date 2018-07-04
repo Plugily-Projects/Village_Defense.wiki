@@ -133,7 +133,7 @@ The event is called when the player chose kit in game.
 
 > **event#isCancelled()** - returns true if event is cancelled
 
-❗️ **Cancelling the event doesn't really influence the in-game kit chooser, this should be used for external add-ons**
+❗️ **Cancelling the event doesn't really influence the in-game kit chooser, #isCancelled() should be used for external add-ons**
 
 ***
 
