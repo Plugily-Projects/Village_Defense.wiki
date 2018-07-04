@@ -9,9 +9,9 @@
 ❗️ **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
 # Events
-`Event name [since]`
-* VillageEvent **(generic event)** [3.0.0]
-* [VillageGameJoinAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable) [3.0.0]
+`Event name [since] [extra attributes]`
+* VillageEvent [3.0.0] [Generic event]
+* [VillageGameJoinAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable) [3.0.0] [Cancellable]
 * [VillageGameLeaveAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegameleaveattemptevent) [3.0.0]
 * [VillageGameStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestartevent) [3.0.0]
 * [VillageGameStopEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestopevent) [3.0.0]
