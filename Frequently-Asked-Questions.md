@@ -18,6 +18,7 @@
 **What Village Defense 3 modifies in the world:**
 * Blocks mob spawning other than Village Defense ones
 * Cleans hoppers inventories
+* Manipulates Villager entities
 
 **Using Village Defense you accept GPLv3 license and limitations of liability that Village Defense can cause, please become acquainted with following warnings before using Village Defense on a production server.**
 
