@@ -10,6 +10,7 @@
 
 # Events
 `Event name [since]`
+* VillageEvent (generic event) [3.0.0]
 * [VillageGameJoinAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable) [3.0.0]
 * [VillageGameLeaveAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegameleaveattemptevent) [3.0.0]
 * [VillageGameStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestartevent) [3.0.0]
