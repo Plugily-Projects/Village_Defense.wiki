@@ -215,13 +215,13 @@ Very easy, right?
 
 | Statistic name (enum) | Statistic identifier (string) (for advanced things) | Type |
 |-----------------------|-----------------------------------------------------|------|
-| ORBS                  | orbs                                                | int  |
-| KILLS                 | kills                                               | int  |
-| DEATHS                | deaths                                              | int  |
-| GAMES_PLAYED          | gamesplayed                                         | int  |
-| HIGHEST_WAVE          | highestwave                                         | int  |
-| LEVEL                 | level                                               | int  |
-| XP                    | xp                                                  | int  |
+| ORBS (❗️ non-persistent)| orbs                                                | int  |
+| KILLS                  | kills                                               | int  |
+| DEATHS                 | deaths                                              | int  |
+| GAMES_PLAYED           | gamesplayed                                         | int  |
+| HIGHEST_WAVE           | highestwave                                         | int  |
+| LEVEL                  | level                                               | int  |
+| XP                     | xp                                                  | int  |
 
 # Kit registry
 Registering new kit is quite simple.
