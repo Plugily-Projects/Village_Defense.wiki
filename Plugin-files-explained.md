@@ -36,7 +36,7 @@ For customizing custom permissions check out [this section](https://github.com/P
 
 **Part of config.yml**
 
-![](https://i.imgur.com/b4GNABA.png)
+![](https://i.imgur.com/3fH8j8k.png)
 
 ***
 
