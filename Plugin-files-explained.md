@@ -58,7 +58,7 @@ However, you can use localization support which was implemented in VD 3.
 
 To change locale of plugin go to **config.yml** and modify **locale** value.
 
-![](https://i.imgur.com/2WzWzqU.png)
+![](https://i.imgur.com/gmVmWwj.png)
 
 **Valid localizations:**
 * default (English)
