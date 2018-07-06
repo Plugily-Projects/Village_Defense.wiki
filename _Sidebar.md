@@ -18,6 +18,6 @@
 
 ***
 
-### Custom Kits addon
-* [Commands and Permissions](https://github.com/Plajer/Village_Defense/wiki/Custom-Kits-Commands-And-Permissions)
-* [FAQ and Setup](https://github.com/Plajer/Village_Defense/wiki/Custom-Kits-FAQ)
+### Enhancements addon
+* [Commands and Permissions](https://github.com/Plajer/Village_Defense/wiki/Enhancements-Commands-And-Permissions)
+* [FAQ and Setup](https://github.com/Plajer/Village_Defense/wiki/Enhancements-FAQ)
