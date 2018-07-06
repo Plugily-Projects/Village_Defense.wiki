@@ -225,7 +225,7 @@ The event is called when player receive new statistic.
 
 ## Table of contents
 * [Retrieving online players stats](https://github.com/Plajer-Lair/Village_Defense/wiki/API#retrieving-online-players-stats)
-* Retrieving offline players stats (soon)
+* Accessing sorted all players statistics (soon)
 * [Statistic types](https://github.com/Plajer-Lair/Village_Defense/wiki/API#available-statistic-types)
 
 ### **Retrieving online players stats**
