@@ -21,7 +21,7 @@
 * [VillageGameStateChangeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestatechangeevent) [3.8.0]
 * [VillagePlayerStatisticChangeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villageplayerstatisticchangeevent) [3.8.0]
 * VillageGolemUpgradeEvent [3.8.0]
-* VillagePowerupPickEvent [3.8.0]
+* [VillagePowerupPickEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagepoweruppickevent) [3.8.0]
 
 
 ***
@@ -220,6 +220,26 @@ The event is called when player receive new statistic.
 > **event#getStatisticType()** - returns statistic of StatsStorage.StatisticType enum
 
 > **event#getNumber()** - returns current value of statistic
+
+***
+
+### **VillagePowerupPickEvent**
+
+The event is called when player pick up a power-up.
+
+**Example:**
+```java
+    @EventHandler
+    public void onPowerupPick(VillagePowerupPickEvent event){
+        PowerupManager.PowerupType powerupType = event.getPowerupType();
+        event.getPlayer().sendMessage("You've picked up " + powerupType.getName() + "!");
+    }
+```
+> **event#getPowerupType()** - returns power up type of PowerupManager.PowerupType enum
+
+> **event#getPlayer()** - returns player involved in this event
+
+> **event#getArena()** - returns arena player is playing
 
 # Stats storage
 
