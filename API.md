@@ -46,7 +46,7 @@ The event is called when a player is trying to join an arena.
 
 > **event#isCancelled()** - returns true if event is cancelled
 
-❗️ **A message from language file is sent to the player when attempt is cancelled** (see In-Game.Join-Cancelled-Via-API in language.yml)
+❗️ **A message from language file is sent to the player when the attempt is cancelled** (see In-Game.Join-Cancelled-Via-API in language.yml)
 
 
 ***
@@ -54,7 +54,7 @@ The event is called when a player is trying to join an arena.
 
 ### **VillageGameStartEvent**
 
-The event is called when arena starts.
+The event is called when the arena starts.
 
 **Example:**
 ```java
@@ -140,7 +140,7 @@ The event is called when the player chose kit in game.
 
 ### **VillageWaveEndEvent**
 
-The event is called when wave is finished (all zombies are killed).
+The event is called when the wave is finished (all zombies are killed).
 
 **Example:**
 ```java
@@ -161,7 +161,7 @@ The event is called when wave is finished (all zombies are killed).
 
 ### **VillageWaveStartEvent**
 
-The event is called when wave starts.
+The event is called when the wave starts.
 
 **Example:**
 ```java
@@ -202,7 +202,7 @@ The event is called when arena game state changes.
 
 ### **VillagePlayerStatisticChangeEvent**
 
-The event is called when player receive new statistic.
+The event is called when the player receives a new statistic.
 
 **Example:**
 ```java
@@ -225,7 +225,7 @@ The event is called when player receive new statistic.
 
 ### **VillagePowerupPickEvent**
 
-The event is called when player pick up a power-up.
+The event is called when the player picks up a power-up.
 
 **Example:**
 ```java
