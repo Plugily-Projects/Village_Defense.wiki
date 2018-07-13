@@ -20,7 +20,7 @@
 * [VillageWaveStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagewavestartevent) [3.0.0]
 * [VillageGameStateChangeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestatechangeevent) [3.8.0]
 * [VillagePlayerStatisticChangeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villageplayerstatisticchangeevent) [3.8.0]
-* VillageGolemUpgradeEvent [3.8.0]
+* [VillageGolemUpgradeEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegolemupgradeevent) [3.8.0]
 * [VillagePowerupPickEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagepoweruppickevent) [3.8.0]
 
 
@@ -239,6 +239,38 @@ The event is called when the player receives a new statistic.
 > **event#getStatisticType()** - returns statistic of StatsStorage.StatisticType enum
 
 > **event#getNumber()** - returns current value of statistic
+
+***
+
+### **VillageGolemUpgradeEvent**
+
+The event is called when the player upgrades a golem.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGolemUpgrade(VillageGolemUpgradeEvent event){
+        double health = event.getIronGolem().getMaxHealth();
+        double originHealth = event.getOriginalHealth();
+        if(health == originHealth){
+            //Golem was healed
+            event.getPlayer().sendMessage("You've healed your golem!");
+        } else{
+            //Golem's health was upgraded
+            event.getPlayer().sendMessage("Your golem's health has increased by " + (health - originHealth));
+        }
+    }
+```
+
+> **event#getIronGolem()** - returns event iron golem entity
+
+> **event#getOriginalHealth()** - returns max health of iron golem before upgrade
+
+> **event#getPlayer()** - returns player who owns* and who has upgraded golem
+
+* may change in the future
+
+> **event#getArena()** - returns arena where golem was upgraded
 
 ***
 
