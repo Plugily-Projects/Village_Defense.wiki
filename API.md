@@ -5,6 +5,7 @@
 * [API Events](https://github.com/Plajer-Lair/Village_Defense/wiki/API#events)
 * [Stats storage](https://github.com/Plajer-Lair/Village_Defense/wiki/API#stats-storage)
 * [Kit registry](https://github.com/Plajer-Lair/Village_Defense/wiki/API#kit-registry)
+* Manipulating player join/leave attempts
 
 ❗️ **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
