@@ -268,7 +268,7 @@ The event is called when the player upgrades a golem.
 
 > **event#getPlayer()** - returns player who owns* and who has upgraded golem
 
-* may change in the future
+`* may change in the future`
 
 > **event#getArena()** - returns arena where golem was upgraded
 
