@@ -10,7 +10,7 @@
 
 # Events
 `Event name [since] [extra attributes]`
-* VillageEvent [3.0.0] [Generic event]
+* [VillageEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villageevent-generic) [3.0.0] [Generic event]
 * [VillageGameJoinAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamejoinattemptevent-cancellable) [3.0.0] [Cancellable]
 * [VillageGameLeaveAttemptEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegameleaveattemptevent) [3.0.0]
 * [VillageGameStartEvent](https://github.com/Plajer-Lair/Village_Defense/wiki/API#villagegamestartevent) [3.0.0]
@@ -25,6 +25,25 @@
 
 
 ***
+
+### **VillageEvent** (**Generic**)
+
+The event is called **everytime** any Village Defense event is called because it's a generic event
+
+**Example:**
+```java
+    @EventHandler
+    public void onEventCall(VillageEvent event){
+        if(event instanceof VillagePowerupPickEvent){
+            Bukkit.getConsoleSender().sendMessage("VillagePowerupPickEvent was called!");
+        }
+    }
+```
+
+> event#getArena() - returns event arena for which event was called
+
+***
+
 
 ### **VillageGameJoinAttemptEvent** (**Cancellable**)
 
