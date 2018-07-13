@@ -257,7 +257,7 @@ The event is called when the player upgrades a golem.
             event.getPlayer().sendMessage("You've healed your golem!");
         } else{
             //Golem's health was upgraded
-            event.getPlayer().sendMessage("Your golem's health has increased by " + (health - originHealth));
+            event.getPlayer().sendMessage("Your golem's maximum health has increased by " + (health - originHealth));
         }
     }
 ```
