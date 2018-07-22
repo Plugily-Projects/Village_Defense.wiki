@@ -6,20 +6,23 @@ Every map contains Secret Well, Lobby room and configured arena.
 ❗️ **The shop is not included with the map!**
 
 ## Table of contents
-* [Small Village](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps#small-village)
+* [Quarry](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps#quarry)
 * [Village](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps#village)
 
-## Small Village
-**Download link:** http://www.mediafire.com/file/1c9k7h71wuu1rs1/SmallVillage.zip
+## Quarry
+**Quarry map from original Village Defense map pack**
+
+**Download link:** http://www.mediafire.com/file/71cs388sh2m884f/Quarry+-+VD+map+and+config.zip
 
 **Screenshots:**
 
-![](https://i.imgur.com/yIJA5Ad.png)
+![](https://i.imgur.com/N8EHEZP.jpg)
 
-## Village
+## Hollow
+**Hollow map from original Village Defense map pack**
 
-**Download link:** http://www.mediafire.com/file/poyxpykscbv4v8a/Village.zip
+**Download link:** http://www.mediafire.com/file/b5ffhdd4ladfr5l/Hollow+-+VD+map+and+config.zip
 
 **Screenshots:**
 
-![](https://i.imgur.com/ER9CMB1.jpg)
+![](https://i.imgur.com/GMmTz1b.jpg)
