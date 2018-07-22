@@ -1,4 +1,4 @@
-![](https://i.imgur.com/3oxOY3v.png)
+![](https://i.imgur.com/ZMPQeCz.png)
 ### **General**
 * [Home](https://github.com/Plajer-Lair/Village_Defense/wiki)
 * [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions)
