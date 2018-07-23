@@ -7,7 +7,7 @@ Every map contains Secret Well, Lobby room and configured arena.
 
 ## Table of contents
 * [Quarry](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps#quarry)
-* [Village](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps#village)
+* [Hollow](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps#hollow)
 
 ## Quarry
 **Quarry map from original Village Defense map pack**
