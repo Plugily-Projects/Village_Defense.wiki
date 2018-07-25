@@ -9,13 +9,14 @@
 ## Commands and permissions
 `[required argument]    (optional argument)`
 ### 🔵 Player commands
-| Command                   | Permission                                                     | Description                                                 |
-|---------------------------|----------------------------------------------------------------|-------------------------------------------------------------|
-| /vd join [arena]          | villagedefense.join.%arena% villagedefense.join.* (all arenas) | Joins specified arena                                       |
-| /vd stats (online player) | none                                                           | Shows your stats                                            |
-| /vd leave                 | none                                                           | Quits current game. You can disable game quit in config.yml |
-| /vd top [statistic]       | none                                                           | Shows top 10 users from requested statistic                 |
-| /vd selectkit             | villagedefense.command.selectkit                               | Change kit while being in game                              |
+| Command                   | Permission                                                           | Description                                                 |
+|---------------------------|----------------------------------------------------------------------|-------------------------------------------------------------|
+| /vd join [arena]          | villagedefense.join.%arena% villagedefense.join.* (all arenas)       | Joins specified arena                                       |
+| /vd randomjoin            | **Requires permission `villagedefense.join.*` to access all arenas** | Joins random **not started** arena                          |
+| /vd stats (online player) | none                                                                 | Shows your stats                                            |
+| /vd leave                 | none                                                                 | Quits current game. You can disable game quit in config.yml |
+| /vd top [statistic]       | none                                                                 | Shows top 10 users from requested statistic                 |
+| /vd selectkit             | villagedefense.command.selectkit                                     | Change kit while being in game                              |
 
 ### 🔴 Admin commands
 💡 **You can use `villagedefense.admin.*` permission to give all admin commands permission**
