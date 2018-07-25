@@ -56,7 +56,7 @@ This problem is caused mainly when you try to delete this file before you restar
 ***
 
 ### Supported versions of Village Defense 3
-Supported versions are currently 1.8.x, 1.9.2, 1.11.x, 1.12 - 1.12.2.
+Supported versions are currently 1.9-1.13
 If your plugin doesn't startup and you don't have this version you're receiving this message:
 ```
   _   _           _                                                    _                _ 
