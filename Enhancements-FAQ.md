@@ -1,3 +1,8 @@
+## How does replay ability work?
+After the game ends players receive message "Game has ended! Want to play again? Click here" like in the biggest network and when you click it you'll be teleported to the new arena!
+
+**If you have one arena per server (bungee cord) it will teleport it to the different server too! Just configure it in replay_notifier.yml file**
+
 ## My kits aren't updated in Village Defense game!
 Make sure you've reloaded custom kits to register updated values.
 
