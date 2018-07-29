@@ -61,12 +61,12 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 ![](https://i.imgur.com/gmVmWwj.png)
 
 **Valid localizations:**
-* default (English)
-* pl (Polish/Polski)
-* de (German/Deutsch) (by Tigerkatze)
-* es (Spanish/Español) (by POEditor contributors)
-* id (Indonesian/Indonesia) (by POEditor contributors (Yume))
-* fr (French/Français) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-en.png) default (English)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-pl.png) pl (Polish/Polski)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-de.png) de (German/Deutsch) (by Tigerkatze)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-es.png) es (Spanish/Español) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-id.png) id (Indonesian/Indonesia) (by POEditor contributors (Yume))
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-fr.png) fr (French/Français) (by POEditor contributors)
 
 ***
 
