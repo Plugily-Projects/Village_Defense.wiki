@@ -61,7 +61,7 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 ![](https://i.imgur.com/gmVmWwj.png)
 
 **Valid localizations:**
-* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-en.png) default (English)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-gb.png) default (English)
 * ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-pl.png) pl (Polish/Polski)
 * ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-de.png) de (German/Deutsch) (by Tigerkatze)
 * ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-es.png) es (Spanish/Español) (by POEditor contributors)
