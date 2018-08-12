@@ -1,3 +1,5 @@
+# List of LeaderHeads statistics
+
 | Statistic name | Description                                     |
 |----------------|-------------------------------------------------|
 | vd-kills       | Shows the players with the most kills           |
