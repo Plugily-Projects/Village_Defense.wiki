@@ -14,6 +14,8 @@ Every map contains Secret Well, Lobby room and configured arena.
 
 **Download link:** http://www.mediafire.com/file/71cs388sh2m884f/Quarry+-+VD+map+and+config.zip
 
+**Coordinates:** 0, 80, 0
+
 **Screenshots:**
 
 ![](https://i.imgur.com/N8EHEZP.jpg)
@@ -22,6 +24,8 @@ Every map contains Secret Well, Lobby room and configured arena.
 **Hollow map from original Village Defense map pack**
 
 **Download link:** http://www.mediafire.com/file/b5ffhdd4ladfr5l/Hollow+-+VD+map+and+config.zip
+
+**Coordinates:** -50, 72, 50
 
 **Screenshots:**
 
