@@ -8,7 +8,7 @@
 * [PAPI Placeholders](https://github.com/Plajer-Lair/Village_Defense/wiki/Placeholders)
 
 ### **Support**
-* [Setup tutorial](https://www.youtube.com/watch?v=opRAhehMS2M)
+* [Setup tutorial](https://youtu.be/16GS6zAte5I)
 * [FAQ](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions) - Problems & tips
 * [Plugin files explained](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained)
 
