@@ -22,6 +22,7 @@ Every map contains Secret Well, Lobby room and configured arena.
 
 ## Hollow
 **Hollow map from original Village Defense map pack**
+❗️ **Door setup in this map may be broken! Please re-setup it when it breaks.**
 
 **Download link:** http://www.mediafire.com/file/b5ffhdd4ladfr5l/Hollow+-+VD+map+and+config.zip
 
