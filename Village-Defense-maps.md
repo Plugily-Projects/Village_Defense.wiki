@@ -12,7 +12,7 @@ Every map contains Secret Well, Lobby room and configured arena.
 ## Quarry
 **Quarry map from original Village Defense map pack**
 
-**Download link:** http://www.mediafire.com/file/35c3nh2al9k6nyd/Quarry.zip/file
+**Download link:** http://www.mediafire.com/file/71cs388sh2m884f/Quarry_-_VD_map_and_config.zip/file
 
 **Coordinates:** 0, 80, 0
 
