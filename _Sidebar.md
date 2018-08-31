@@ -1,19 +1,19 @@
-![](https://i.imgur.com/ZMPQeCz.png)
+[![](https://i.imgur.com/xAe7WWE.png)](https://plajer.xyz/wiki/mc/villagedefense/)
 ### **General**
-* [Home](https://github.com/Plajer-Lair/Village_Defense/wiki)
-* [Commands and Permissions](https://github.com/Plajer-Lair/Village_Defense/wiki/Commands-and-Permissions)
-* [Free maps](https://github.com/Plajer-Lair/Village_Defense/wiki/Village-Defense-maps)
-* [Plugin addons](https://github.com/Plajer-Lair/Village_Defense/wiki/Addons)
-* [Server tips](https://github.com/Plajer-Lair/Village_Defense/wiki/Tips)
-* [PAPI Placeholders](https://github.com/Plajer-Lair/Village_Defense/wiki/Placeholders)
+* [Home](https://plajer.xyz/wiki/mc/villagedefense/)
+* [Commands and Permissions](https://plajer.xyz/wiki/mc/villagedefense/cmds_and_perms.php)
+* [Free maps](https://plajer.xyz/wiki/mc/villagedefense/free_maps.php)
+* [Plugin addons](https://plajer.xyz/wiki/mc/villagedefense/addons.php)
+* [Server tips](https://plajer.xyz/wiki/mc/villagedefense/tips.php)
+* [PAPI Placeholders](https://plajer.xyz/wiki/mc/villagedefense/papi_placeholders.php)
 
 ### **Support**
 * [Setup tutorial](https://youtu.be/16GS6zAte5I)
-* [FAQ](https://github.com/Plajer-Lair/Village_Defense/wiki/Frequently-Asked-Questions) - Problems & tips
-* [Plugin files explained](https://github.com/Plajer-Lair/Village_Defense/wiki/Plugin-files-explained)
+* [FAQ](https://plajer.xyz/wiki/mc/villagedefense/faq.php) - Problems & tips
+* [Plugin files explained](https://plajer.xyz/wiki/mc/villagedefense/configuration.php)
 
 ### **Developement space**
-* [Developer API](https://github.com/Plajer-Lair/Village_Defense/wiki/API)
+* [Developer API](https://plajer.xyz/wiki/mc/villagedefense/api.php)
 * [Java Docs](https://plajer-lair.github.io/Village_Defense/)
 
 ***
