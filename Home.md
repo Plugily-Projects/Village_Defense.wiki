@@ -1,3 +1,18 @@
+<p style="text-align:center"><a href="https://plajer.xyz/wiki/mc/villagedefense/"><img src="https://i.imgur.com/ArAQo4Y.png"></a></p>
+
+
+***
+
+
+***
+
+
+***
+
+
+***
+
+
 ![](https://i.imgur.com/BGzirpT.png)
 ## Village Defense 3 official wiki!
 
