@@ -1,4 +1,4 @@
-<p style="text-align:center"><a href="https://plajer.xyz/wiki/mc/villagedefense/"><img src="https://i.imgur.com/ArAQo4Y.png"></a></p>
+<p style="text-align:center"><a href="https://plajer.xyz/wiki/mc/villagedefense/index.php"><img src="https://i.imgur.com/ArAQo4Y.png"></a></p>
 
 
 ***
