@@ -1,4 +1,4 @@
-[![](https://i.imgur.com/gqFcKep.png)](https://plajer.xyz/wiki/mc/villagedefense/)
+[![](https://i.imgur.com/gqFcKep.png)](https://plajer.xyz/wiki/mc/villagedefense/index.php)
 ### **General**
 * [Home](https://plajer.xyz/wiki/mc/villagedefense/)
 * [Commands and Permissions](https://plajer.xyz/wiki/mc/villagedefense/cmds_and_perms.php)
